@@ -26,6 +26,16 @@ const categories = ["All", "SEO", "Web Development", "Google Ads", "Marketing", 
 
 const blogPosts = [
   {
+    slug: "choosing-a-digital-marketing-agency-in-bristol",
+    title: "Choosing a Digital Marketing Agency in Bristol: Questions to Ask First",
+    excerpt: "Choosing a digital marketing agency in Bristol? Learn what to ask about services, account ownership, reporting, fees and contracts before signing.",
+    category: "Marketing",
+    date: "2026-11-29",
+    readTime: "10 min read",
+    image: "/blog/choosing-a-digital-marketing-agency-in-bristol/digital-marketing-agency-bristol-featured.webp",
+    featured: true,
+  },
+  {
     "slug": "meta-ads-vs-google-ads",
     "title": "Meta Ads vs Google Ads: Which Should a UK Small Business Choose First?",
     "excerpt": "Google Ads reaches people already searching; Meta Ads finds new buyers on Facebook and Instagram. See which to start with and how to track both.",
