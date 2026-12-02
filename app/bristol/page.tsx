@@ -22,9 +22,9 @@ import {
   Award,
 } from "lucide-react"
 
-const title = "Bristol Digital Marketing Agency | Linkedo"
+const title = "Digital Marketing Agency Bristol | SEO, Ads, Web | Linkedo"
 const description =
-  "Linkedo offers SEO, Google Ads, Meta Ads & Web Design for Bristol businesses. UK-based, no lock-in contracts. Book a free strategy call."
+  "Linkedo is a digital marketing agency for Bristol businesses: SEO, Google Ads, Meta Ads and websites. Open 24/7, no lock-in contracts. Book a free call."
 
 export const metadata: Metadata = {
   title,
@@ -76,28 +76,69 @@ const bristolServiceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   "@id": "https://linkedo.co.uk/bristol#service",
-  name: "Bristol Digital Marketing Services",
-  serviceType: "Digital Marketing",
-  description:
-    "London-based digital marketing agency serving Bristol businesses with SEO, Google Ads, Meta Ads, and web development strategies that deliver measurable results.",
-  url: "https://linkedo.co.uk/bristol",
-  provider: { "@id": "https://linkedo.co.uk/#organization" },
-  areaServed: [
-    { "@type": "City", name: "Bristol" },
-    { "@type": "AdministrativeArea", name: "South West England" },
-    { "@type": "Country", name: "United Kingdom" },
-  ],
-  hasOfferCatalog: {
-    "@type": "OfferCatalog",
-    name: "Bristol Digital Marketing Services",
-    itemListElement: [
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Website Development", url: "https://linkedo.co.uk/web-development" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "SEO Services", url: "https://linkedo.co.uk/seo" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Google Ads Management", url: "https://linkedo.co.uk/google-ads" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Meta Ads", url: "https://linkedo.co.uk/meta-ads" } },
-    ],
+  "name": "Bristol Digital Marketing Services",
+  "serviceType": "Digital Marketing",
+  "description": "Digital marketing for Bristol businesses: SEO, Google Ads, Meta Ads, web development and branding, worked remotely with monthly reporting and no lock-in contracts.",
+  "url": "https://linkedo.co.uk/bristol",
+  "provider": {
+    "@id": "https://linkedo.co.uk/#organization"
   },
-  logo: "https://linkedo.co.uk/favicon.png",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Bristol"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "South West England"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Bristol Digital Marketing Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Website Development",
+          "url": "https://linkedo.co.uk/web-development"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "SEO Services",
+          "url": "https://linkedo.co.uk/seo"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Google Ads Management",
+          "url": "https://linkedo.co.uk/google-ads"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Meta Ads",
+          "url": "https://linkedo.co.uk/meta-ads"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Branding & Identity",
+          "url": "https://linkedo.co.uk/branding"
+        }
+      }
+    ]
+  }
 }
 
 const bristolBreadcrumbSchema = {
@@ -111,68 +152,152 @@ const bristolBreadcrumbSchema = {
 }
 
 const faqs = [
-  {
-    question: "How much do your digital marketing services cost in Bristol?",
-    answer:
-      "Our pricing is tailored to your business size, goals, and chosen services. We offer flexible, transparent packages in GBP with no hidden fees — contact us for a free quote specific to your Bristol business.",
-  },
-  {
-    question: "Which areas of Bristol do you cover?",
-    answer:
-      "We serve businesses across the whole of Bristol, including the city centre, Clifton, Temple Quarter, Harbourside, Redcliffe, Southville, Bedminster, Filton, and all surrounding districts.",
-  },
-  {
-    question: "How long does SEO take to show results in Bristol?",
-    answer:
-      "Most Bristol businesses begin seeing measurable improvements within 3 to 6 months. SEO is a long-term investment — the results compound over time and deliver sustainable, lasting visibility.",
-  },
-  {
-    question: "Do you work with small businesses in Bristol?",
-    answer:
-      "Absolutely. We work with businesses of all sizes, from sole traders and startups to established SMEs across Bristol. Every strategy is scaled and priced to match your budget and growth stage.",
-  },
-  {
-    question: "Do I need to meet you in person or can we work remotely?",
-    answer:
-      "We work seamlessly with Bristol businesses both remotely and in person. All onboarding, reporting, and strategy sessions can be conducted online — making it convenient for busy Bristol business owners.",
-  },
-  {
-    question: "Can I run SEO and Google Ads at the same time?",
-    answer:
-      "Yes — and we strongly recommend it. Running SEO alongside Google Ads gives your Bristol business both immediate paid visibility and long-term organic growth, maximising your overall digital presence.",
-  },
-  {
-    question: "Is your agency GDPR compliant?",
-    answer:
-      "Yes, Linkedo is fully GDPR compliant. Every campaign, website, and data process we manage meets UK data protection regulations, giving your Bristol business and your customers complete peace of mind.",
-  },
-  {
-    question: "How do I get started with Linkedo in Bristol?",
-    answer:
-      "Simply book a free strategy call or email us at info@linkedo.co.uk. We'll discuss your goals, audit your current digital presence, and recommend the best strategy for your Bristol business.",
-  },
+  { question: "How much do your digital marketing services cost in Bristol?", answer: <>It depends on which services you need and how big the work is. Our <Link href="/pricing" className="text-primary hover:underline">pricing page</Link> shows a starting price for each service; for anything beyond that we'll give you a written quote in GBP after a free call about your Bristol business.</> },
+  { question: "Which areas of Bristol do you cover?", answer: <>We serve businesses across the whole of Bristol, including the city centre, Clifton, Temple Quarter, Harbourside, Redcliffe, Southville, Bedminster, Filton, and all surrounding districts.</> },
+  { question: "How long does SEO take to show results in Bristol?", answer: <>SEO usually takes months, not weeks. How long depends on how competitive your service is in Bristol, the state of your website today and how much content and technical work it needs. We'll tell you what to expect for your own site after the strategy call.</> },
+  { question: "Do you work with small businesses in Bristol?", answer: <>Absolutely. We work with businesses of all sizes, from sole traders and startups to established SMEs across Bristol. Every strategy is scaled and priced to match your budget and growth stage.</> },
+  { question: "Do I need to meet you in person or can we work remotely?", answer: <>We work with Bristol businesses remotely. Onboarding, strategy sessions and reporting all happen by phone, email or video call, so you don't need to travel or set aside half a day for a meeting.</> },
+  { question: "Can I run SEO and Google Ads at the same time?", answer: <>Yes. <Link href="/google-ads" className="text-primary hover:underline">Google Ads</Link> can bring visits as soon as a campaign is live, while <Link href="/seo" className="text-primary hover:underline">SEO</Link> builds visibility over time, so many businesses run both. If budget is tight, we'll help you decide which to start with.</> },
+  { question: "Is your agency GDPR compliant?", answer: <>Yes. We work in line with UK GDPR in how we collect, store and use data for websites and campaign tracking, and we can advise you on good practice for your own site.</> },
+  { question: "How do I get started with Linkedo in Bristol?", answer: <>Book a <Link href="/contact" className="text-primary hover:underline">free strategy call</Link> or email info@linkedo.co.uk. We'll talk about your goals, look at your current website and search visibility, and recommend where to start.</> },
+  { question: "Do you have an office in Bristol?", answer: <>No. Linkedo works with Bristol businesses remotely, by phone, email and video call. You get the same plan, reports and contact whichever part of Bristol you are in.</> },
+  { question: "How should I compare digital marketing agencies in Bristol?", answer: <>Ask each agency the same questions: who will do the work, what happens in the first months, how success is measured and what the contract says. Our guide on <Link href="/blog/choosing-a-digital-marketing-agency-in-bristol" className="text-primary hover:underline">choosing a digital marketing agency in Bristol</Link> lists the questions and the red flags.</> },
+  { question: "Do you build online shops for Bristol retailers?", answer: <>Yes. We build <Link href="/web-development" className="text-primary hover:underline">websites</Link>, including online shops. Before you brief anyone, our <Link href="/blog/ecommerce-website-design-checklist-bristol" className="text-primary hover:underline">ecommerce website design checklist for Bristol businesses</Link> covers what a shop needs, from product pages to delivery and returns information.</> },
+  { question: "What should I have ready for the strategy call?", answer: <>Your website address, the services or products you most want to sell, the areas of Bristol or the UK you want customers from, and, if you already advertise, access to your Google Ads or Meta account. If you don't have these, we can still talk it through.</> },
+  { question: "Should I advertise on Google or on Facebook and Instagram?", answer: <>Google Ads reach people who are already searching for what you offer; <Link href="/meta-ads" className="text-primary hover:underline">Meta Ads</Link> reach people on Facebook and Instagram by area and interest before they search. Our guide to <Link href="/blog/meta-ads-vs-google-ads" className="text-primary hover:underline">Meta Ads vs Google Ads</Link> explains the difference.</> },
+  { question: "Are you open outside office hours?", answer: <>Yes. Linkedo is open 24/7. Call +44 7927 969991, email info@linkedo.co.uk or <Link href="/contact" className="text-primary hover:underline">book a free strategy call</Link>.</> },
 ]
 
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: faqs.map((f) => ({
-    "@type": "Question",
-    name: f.question,
-    acceptedAnswer: { "@type": "Answer", text: f.answer },
-  })),
+  "@id": "https://linkedo.co.uk/bristol#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much do your digital marketing services cost in Bristol?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on which services you need and how big the work is. Our pricing page shows a starting price for each service; for anything beyond that we'll give you a written quote in GBP after a free call about your Bristol business."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which areas of Bristol do you cover?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We serve businesses across the whole of Bristol, including the city centre, Clifton, Temple Quarter, Harbourside, Redcliffe, Southville, Bedminster, Filton, and all surrounding districts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does SEO take to show results in Bristol?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "SEO usually takes months, not weeks. How long depends on how competitive your service is in Bristol, the state of your website today and how much content and technical work it needs. We'll tell you what to expect for your own site after the strategy call."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you work with small businesses in Bristol?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Absolutely. We work with businesses of all sizes, from sole traders and startups to established SMEs across Bristol. Every strategy is scaled and priced to match your budget and growth stage."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to meet you in person or can we work remotely?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We work with Bristol businesses remotely. Onboarding, strategy sessions and reporting all happen by phone, email or video call, so you don't need to travel or set aside half a day for a meeting."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I run SEO and Google Ads at the same time?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Google Ads can bring visits as soon as a campaign is live, while SEO builds visibility over time, so many businesses run both. If budget is tight, we'll help you decide which to start with."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is your agency GDPR compliant?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We work in line with UK GDPR in how we collect, store and use data for websites and campaign tracking, and we can advise you on good practice for your own site."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get started with Linkedo in Bristol?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Book a free strategy call or email info@linkedo.co.uk. We'll talk about your goals, look at your current website and search visibility, and recommend where to start."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you have an office in Bristol?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Linkedo works with Bristol businesses remotely, by phone, email and video call. You get the same plan, reports and contact whichever part of Bristol you are in."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How should I compare digital marketing agencies in Bristol?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ask each agency the same questions: who will do the work, what happens in the first months, how success is measured and what the contract says. Our guide on choosing a digital marketing agency in Bristol lists the questions and the red flags."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you build online shops for Bristol retailers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We build websites, including online shops. Before you brief anyone, our ecommerce website design checklist for Bristol businesses covers what a shop needs, from product pages to delivery and returns information."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I have ready for the strategy call?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your website address, the services or products you most want to sell, the areas of Bristol or the UK you want customers from, and, if you already advertise, access to your Google Ads or Meta account. If you don't have these, we can still talk it through."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I advertise on Google or on Facebook and Instagram?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Google Ads reach people who are already searching for what you offer; Meta Ads reach people on Facebook and Instagram by area and interest before they search. Our guide to Meta Ads vs Google Ads explains the difference."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are you open outside office hours?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Linkedo is open 24/7. Call +44 7927 969991, email info@linkedo.co.uk or book a free strategy call."
+      }
+    }
+  ]
 }
 
 const trustBadges = [
-  "London-Based Agency",
+  "Open 24/7",
   "GDPR Compliant",
   "GBP Billing",
-  "Bristol-Based Support",
+  "Remote Support",
   "No Lock-in Contracts",
 ]
 
 const stats = [
-  { icon: Users, value: "150+", label: "UK clients served — trusted by B2B businesses across the UK" },
+  { icon: Users, value: "Rolling monthly", label: "No lock-in contracts" },
   { icon: MapPin, value: "Bristol", label: "Focused campaigns — strategies built around the Bristol market" }]
 
 const services = [
@@ -191,7 +316,7 @@ const services = [
   {
     iconName: "BarChart3",
     title: "Google Ads Management in Bristol",
-    description: "Targeted Google Ads campaigns that deliver measurable ROI for Bristol companies.",
+    description: "Google Ads campaigns set up around what Bristol customers search for.",
     href: "/google-ads",
   },
   {
@@ -211,8 +336,8 @@ const services = [
 const benefits = [
   {
     icon: "🏛",
-    title: "London-Based Agency",
-    text: "Full legal accountability and business transparency you can verify.",
+    title: "Open 24/7",
+    text: "Call, email or book a call at a time that suits you.",
   },
   {
     icon: "💷",
@@ -232,7 +357,7 @@ const benefits = [
   {
     icon: "🤝",
     title: "No Lock-in Contracts",
-    text: "Stay because we deliver results, not because you're contractually obligated.",
+    text: "Rolling arrangements you can review as your business changes.",
   },
   {
     icon: "📊",
@@ -270,7 +395,7 @@ const coverageAreas = [
 ]
 
 const industries = [
-  { icon: "✈️", name: "Technology & Aerospace", description: "Digital growth strategies for Bristol's world-leading tech and aerospace sector." },
+  { icon: "✈️", name: "Technology & Aerospace", description: "Digital growth strategies for Bristol's technology and aerospace businesses." },
   { icon: "💼", name: "Finance & Professional Services", description: "Lead generation and SEO for Bristol's financial and professional services firms." },
   { icon: "🏠", name: "Real Estate & Property", description: "Targeted campaigns to connect Bristol property businesses with qualified buyers and tenants." },
   { icon: "🏥", name: "Healthcare & Clinics", description: "Compliant, trust-building digital marketing for Bristol's healthcare providers and clinics." },
@@ -301,7 +426,7 @@ const processSteps = [
     icon: "📊",
     title: "Reporting & Optimisation",
     description:
-      "You receive clear, jargon-free monthly reports showing exactly what's working and what's improving. We continuously optimise your campaigns to maximise performance and ROI.",
+      "You receive clear, jargon-free monthly reports showing exactly what's working and what's improving. We continuously optimise your campaigns based on what the numbers show.",
   },
 ]
 
@@ -326,11 +451,10 @@ export default function BristolPage() {
                 <span className="text-sm font-medium text-primary uppercase tracking-wider">Bristol, South West England</span>
               </div>
               <h1 className="text-4xl lg:text-5xl xl:text-6xl font-bold text-foreground mb-6">
-                Bristol&apos;s <span className="text-gradient-primary">Digital Marketing Agency</span> — SEO, Ads &amp; Web Design for Growing Businesses
+                <span className="text-gradient-primary">Digital Marketing Agency</span> for Bristol Businesses — SEO, Ads &amp; Web Design
               </h1>
               <p className="text-lg text-muted-foreground mb-8 max-w-3xl">
-                Helping Bristol businesses get found online, generate leads, and grow — with transparent strategies, no
-                lock-in contracts, and a London-based team you can trust.
+                Helping Bristol businesses get found online and win more enquiries, with clear plans, monthly reports and no lock-in contracts.
               </p>
               <div className="flex flex-wrap gap-2 mb-8">
                 {trustBadges.map((badge) => (
@@ -381,12 +505,12 @@ export default function BristolPage() {
           <div className="grid lg:grid-cols-2 gap-10 lg:gap-12 items-center max-w-5xl mx-auto mb-12">
             <div className="space-y-6 text-muted-foreground">
               <p>
-                Linkedo is a London-based digital marketing agency helping Bristol businesses grow online. From Temple
+                Linkedo is a digital marketing agency helping Bristol businesses grow online. From Temple
                 Quarter to Clifton, we deliver SEO, Google Ads, Meta Ads, Web Development, and Website Security — all
                 tailored to the Bristol market.
               </p>
               <p>
-                We operate with full transparency, GBP billing, and no lock-in contracts. As a London-based digital marketing agency serving businesses remotely across the UK, we build every strategy around your goals — with clear communication and a focus on results.
+                We operate with full transparency, GBP billing, and no lock-in contracts. We work with Bristol businesses remotely, by phone, email and video call, and build every plan around your goals.
               </p>
             </div>
 
@@ -434,12 +558,10 @@ export default function BristolPage() {
           </div>
         </Section>
 
-        {/* Why UK-based */}
-        <Section eyebrow="Why Choose Us" title="Why Work With a London-based agency">
+        {/* Why Choose */}
+        <Section eyebrow="Why Choose Us" title="Why Bristol Businesses Work With Linkedo">
           <p className="text-muted-foreground max-w-3xl mb-12">
-            Bristol businesses deserve an agency that understands the local market, operates with full transparency,
-            and delivers consistent results. Linkedo is UK-based, GDPR compliant, and built around the needs of
-            growing B2B businesses across Bristol.
+            Bristol businesses deserve an agency that understands the local market and operates with full transparency. Linkedo works in line with UK GDPR and is built around the needs of growing B2B and B2C businesses across Bristol.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
             {benefits.map((b) => (
@@ -454,7 +576,7 @@ export default function BristolPage() {
             ))}
           </div>
 
-          {/* Bristol Presence card */}
+          {/* Bristol service-area card */}
           <figure className="max-w-4xl mx-auto m-0 mb-6">
             <div className="relative aspect-[21/9] rounded-2xl overflow-hidden border border-border/50">
               <Image
@@ -469,7 +591,7 @@ export default function BristolPage() {
           </figure>
 
           <div className="max-w-4xl mx-auto bg-card/50 border border-border/50 rounded-2xl p-8">
-            <h3 className="text-xl font-semibold text-foreground mb-6 text-center">Our Bristol Presence</h3>
+            <h3 className="text-xl font-semibold text-foreground mb-6 text-center">How We Support Bristol Businesses</h3>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="flex items-start gap-4">
                 <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
@@ -494,11 +616,24 @@ export default function BristolPage() {
                   <Building2 className="w-5 h-5 text-primary" />
                 </div>
                 <div>
-                  <p className="font-medium text-foreground">Registration</p>
-                  <p className="text-sm text-muted-foreground">based in London</p>
+                  <p className="font-medium text-foreground">How We Work</p>
+                  <p className="text-sm text-muted-foreground">Remote, by phone, email and video call</p>
                 </div>
               </div>
             </div>
+          </div>
+        </Section>
+
+        <Section title="Is Linkedo the Right Fit for Your Bristol Business?">
+          <div className="max-w-3xl mx-auto space-y-5 text-muted-foreground">
+            <p><strong>We're likely to suit you if:</strong></p>
+            <ul className="list-disc pl-6 space-y-3">
+            <li>you want one agency to handle your website, SEO and ads, or just one of them;</li>
+            <li>you'd rather work by phone, email and video call than travel to meetings;</li>
+            <li>you want a plan and monthly reports you can read without a glossary;</li>
+            <li>you don't want to be tied into a long contract.</li>
+            </ul>
+            <p><strong>We may not be the right choice if</strong> you want an agency you can visit in a Bristol office, or you need a large in-house team for TV, print or events. If that's you, our guide on <Link href="/blog/choosing-a-digital-marketing-agency-in-bristol" className="text-primary hover:underline">choosing a digital marketing agency in Bristol</Link> will help you find the right partner.</p>
           </div>
         </Section>
 
@@ -563,20 +698,18 @@ export default function BristolPage() {
               Local Insight
             </span>
             <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-6">
-              We Know Bristol&apos;s Business Landscape Inside Out
+              Understanding Bristol&apos;s Business Landscape
             </h2>
             <div className="grid lg:grid-cols-2 gap-8">
               <div className="space-y-6 text-muted-foreground">
                 <p>
-                  Bristol is one of the UK&apos;s fastest-growing cities, with a thriving business ecosystem spanning
-                  Temple Quarter, Redcliffe, Harbourside, and Clifton. Understanding these commercial zones is
+                  Bristol's businesses are spread across very different areas, from Temple Quarter, Redcliffe and Harbourside to Clifton. Understanding these commercial zones is
                   essential to building digital strategies that connect with the right local audience.
                 </p>
                 <p>
                   From the tech startups around Harbourside to the professional firms in Bristol city centre and the
                   independent businesses of Stokes Croft, every Bristol business faces unique digital challenges.
-                  Linkedo combines deep local knowledge with data-driven expertise to deliver campaigns that generate
-                  real, measurable growth.
+                  We plan campaigns around where your customers are and what they search for.
                 </p>
               </div>
               <div>
@@ -615,7 +748,7 @@ export default function BristolPage() {
         <Section
           eyebrow="Our Process"
           title="How We Work With Bristol Businesses"
-          description="We follow a clear, proven four-step process that ensures every Bristol business we work with gets a strategy built around their goals, their market, and their growth potential."
+          description="We follow a clear four-step process that ensures every Bristol business we work with gets a strategy built around their goals, their market, and their growth potential."
         >
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {processSteps.map((step, index) => (
@@ -631,13 +764,32 @@ export default function BristolPage() {
           </div>
         </Section>
 
-        {/* Testimonials */}
-        
+        <Section title="How Pricing Works">
+          <div className="max-w-3xl mx-auto space-y-5 text-muted-foreground">
+            <p>Every service on our <Link href="/pricing" className="text-primary hover:underline">pricing page</Link> has a starting price, and SEO is billed monthly. What you pay depends on:</p>
+            <ul className="list-disc pl-6 space-y-3">
+            <li><strong>which services you need</strong> — a website, SEO, Google Ads, Meta Ads, branding or a mix;</li>
+            <li><strong>how big the job is</strong> — the number of pages, products, locations or campaigns;</li>
+            <li><strong>your ad budget</strong> — the money you spend on Google or Meta ads is set by you.</li>
+            </ul>
+            <p>After the free strategy call, you get a written quote in GBP before any work starts.</p>
+          </div>
+        </Section>
+
+        <Section title="Guides for Bristol Businesses">
+          <div className="max-w-3xl mx-auto space-y-5 text-muted-foreground">
+            <ul className="list-disc pl-6 space-y-3">
+            <li><Link href="/blog/choosing-a-digital-marketing-agency-in-bristol" className="text-primary hover:underline">Choosing a digital marketing agency in Bristol: questions to ask first</Link></li>
+            <li><Link href="/blog/ecommerce-website-design-checklist-bristol" className="text-primary hover:underline">Ecommerce website design checklist for Bristol businesses</Link></li>
+            <li><Link href="/blog/meta-ads-vs-google-ads" className="text-primary hover:underline">Meta Ads vs Google Ads: which is right for you?</Link></li>
+            </ul>
+          </div>
+        </Section>
 
         {/* FAQs */}
-        <Section eyebrow="FAQs" title="Frequently Asked Questions About Our Bristol Services">
+        <Section id="faq" eyebrow="FAQs" title="Frequently Asked Questions About Our Bristol Services">
           <div className="max-w-3xl mx-auto">
-            <FAQAccordion items={faqs} />
+            <FAQAccordion items={faqs} forceMount />
           </div>
         </Section>
 
@@ -652,9 +804,7 @@ export default function BristolPage() {
                 Ready to Grow Your Bristol Business?
               </h2>
               <p className="text-muted-foreground max-w-2xl mx-auto">
-                Bristol&apos;s digital landscape is more competitive than ever — and the businesses investing in SEO,
-                Ads, and web presence today are the ones dominating tomorrow. Book your free strategy call now and let
-                Linkedo build a tailored plan for your Bristol business. No obligation, no lock-in — just honest advice
+                Book your free strategy call and discuss a tailored plan for your Bristol business with Linkedo. No obligation, no lock-in — just honest advice
                 and a clear path to growth.
               </p>
             </div>
