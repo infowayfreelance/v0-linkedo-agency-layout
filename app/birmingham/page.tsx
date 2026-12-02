@@ -22,9 +22,9 @@ import {
   Award,
 } from "lucide-react"
 
-const title = "Digital Marketing Agency Birmingham & West Midlands | Linkedo"
+const title = "Digital Marketing Agency Birmingham, West Midlands | Linkedo"
 const description =
-  "Linkedo is a digital marketing agency for Birmingham and West Midlands businesses: SEO, Google Ads, Meta Ads and web development. No lock-in contracts."
+  "Linkedo is a digital marketing agency for Birmingham and West Midlands businesses: SEO, Google Ads, Meta Ads and websites. Open 24/7, no lock-in contracts."
 
 export const metadata: Metadata = {
   title,
@@ -72,28 +72,69 @@ const birminghamServiceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   "@id": "https://linkedo.co.uk/birmingham#service",
-  name: "Birmingham Digital Marketing Services",
-  serviceType: "Digital Marketing",
-  description:
-    "London-based digital marketing agency serving Birmingham businesses with web development, SEO, Google Ads, and Meta Ads strategies that deliver measurable results.",
-  url: "https://linkedo.co.uk/birmingham",
-  provider: { "@id": "https://linkedo.co.uk/#organization" },
-  areaServed: [
-    { "@type": "City", name: "Birmingham" },
-    { "@type": "AdministrativeArea", name: "West Midlands" },
-    { "@type": "Country", name: "United Kingdom" },
-  ],
-  hasOfferCatalog: {
-    "@type": "OfferCatalog",
-    name: "Birmingham Digital Marketing Services",
-    itemListElement: [
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Website Development", url: "https://linkedo.co.uk/web-development" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "SEO Services", url: "https://linkedo.co.uk/seo" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Google Ads Management", url: "https://linkedo.co.uk/google-ads" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Meta Ads", url: "https://linkedo.co.uk/meta-ads" } },
-    ],
+  "name": "Birmingham Digital Marketing Services",
+  "serviceType": "Digital Marketing",
+  "description": "Digital marketing for Birmingham and West Midlands businesses: SEO, Google Ads, Meta Ads, web development and branding, on rolling monthly agreements with monthly reporting.",
+  "url": "https://linkedo.co.uk/birmingham",
+  "provider": {
+    "@id": "https://linkedo.co.uk/#organization"
   },
-  logo: "https://linkedo.co.uk/favicon.png",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Birmingham"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "West Midlands"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Birmingham Digital Marketing Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Website Development",
+          "url": "https://linkedo.co.uk/web-development"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "SEO Services",
+          "url": "https://linkedo.co.uk/seo"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Google Ads Management",
+          "url": "https://linkedo.co.uk/google-ads"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Meta Ads",
+          "url": "https://linkedo.co.uk/meta-ads"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Branding & Identity",
+          "url": "https://linkedo.co.uk/branding"
+        }
+      }
+    ]
+  }
 }
 
 const birminghamBreadcrumbSchema = {
@@ -109,72 +150,121 @@ const birminghamBreadcrumbSchema = {
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: [
+  "@id": "https://linkedo.co.uk/birmingham#faq",
+  "mainEntity": [
     {
       "@type": "Question",
-      name: "Do you have an office in Birmingham?",
-      acceptedAnswer: {
+      "name": "Do you have an office in Birmingham?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        text: "We are a London-based agency serving clients remotely with clients across Birmingham and the West Midlands. We work fully remotely, delivering the same high-quality service to Birmingham businesses as we do to our London clients.",
-      },
+        "text": "No. Linkedo works with Birmingham and West Midlands businesses remotely, by phone, email and video call, with one point of contact and monthly reporting. We're open 24/7 for enquiries."
+      }
     },
     {
       "@type": "Question",
-      name: "How long before I see results from SEO in Birmingham?",
-      acceptedAnswer: {
+      "name": "How long before I see results from SEO in Birmingham?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        text: "SEO is a long-term strategy. Most Birmingham clients start seeing meaningful improvements in rankings and traffic within 3–6 months, with stronger results building over 6–12 months depending on competition and the current state of their website. If you are comparing agencies, read our guide on how to choose an SEO agency in Birmingham.",
-      },
+        "text": "SEO usually takes months rather than weeks. How long depends on how competitive your services are in Birmingham, how strong your website is today and how much content and technical work is needed. We'll explain what to expect for your site after the strategy call. If you're comparing agencies, read our guide on how to choose an SEO agency in Birmingham."
+      }
     },
     {
       "@type": "Question",
-      name: "Can you run Google Ads for a Birmingham business?",
-      acceptedAnswer: {
+      "name": "Can you run Google Ads for a Birmingham business?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        text: "Absolutely. We manage Google Ads campaigns for businesses across Birmingham, targeting local searches such as 'near me' queries, specific Birmingham districts, and broader West Midlands audiences depending on your goals.",
-      },
+        "text": "Yes. We manage Google Ads campaigns for businesses across Birmingham, targeting local searches such as 'near me' queries, specific Birmingham districts and broader West Midlands audiences, depending on your goals."
+      }
     },
     {
       "@type": "Question",
-      name: "What industries do you serve in Birmingham?",
-      acceptedAnswer: {
+      "name": "What industries do you serve in Birmingham?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        text: "We work with businesses across manufacturing, professional services, finance, real estate, healthcare, e-commerce, and hospitality — sectors well represented across the Birmingham and West Midlands economy.",
-      },
+        "text": "We work with businesses across manufacturing, professional services, finance, real estate, healthcare, e-commerce and hospitality — sectors well represented across the Birmingham and West Midlands economy."
+      }
     },
     {
       "@type": "Question",
-      name: "Are there lock-in contracts?",
-      acceptedAnswer: {
+      "name": "Are there lock-in contracts?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        text: "No. We do not believe in long lock-in contracts. Our retained services run on rolling monthly agreements, giving Birmingham clients the flexibility to scale up, pause, or stop as their business needs change.",
-      },
+        "text": "No. We do not believe in long lock-in contracts. Our retained services run on rolling monthly agreements, giving Birmingham clients the flexibility to scale up, pause, or stop as their business needs change."
+      }
     },
     {
       "@type": "Question",
-      name: "How much does digital marketing cost for a Birmingham business?",
-      acceptedAnswer: {
+      "name": "How much does digital marketing cost for a Birmingham business?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        text: "Pricing depends on the scope of services and the size of your campaigns. We offer transparent pricing and work with businesses of all sizes, from independent traders to established Birmingham companies. Contact us for a tailored quote.",
-      },
+        "text": "Pricing depends on the scope of services and the size of your campaigns. We offer transparent pricing and work with businesses of all sizes, from independent traders to established Birmingham companies. See our pricing or contact us for a tailored quote."
+      }
     },
     {
       "@type": "Question",
-      name: "Do you build websites for Birmingham businesses?",
-      acceptedAnswer: {
+      "name": "Do you build websites for Birmingham businesses?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        text: "Yes. We design and develop professional websites for Birmingham businesses across all sectors. Our sites are built for speed, mobile performance, and conversion — and are optimised for local search from day one.",
-      },
+        "text": "Yes. We design and develop websites for Birmingham businesses across all sectors, built for speed, mobile use and enquiries, and set up for local search from the start."
+      }
     },
     {
       "@type": "Question",
-      name: "Is Linkedo GDPR compliant?",
-      acceptedAnswer: {
+      "name": "Is Linkedo GDPR compliant?",
+      "acceptedAnswer": {
         "@type": "Answer",
-        text: "Yes. As a London-based agency, we operate fully in line with UK GDPR requirements. Our processes for data collection, storage, and campaign tracking are compliant and we can advise Birmingham clients on best practices for their own sites.",
-      },
+        "text": "Yes. We work in line with UK GDPR. Our processes for data collection, storage and campaign tracking are compliant, and we can advise Birmingham clients on good practice for their own sites."
+      }
     },
-  ],
+    {
+      "@type": "Question",
+      "name": "Do you work with businesses outside Birmingham city centre?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We work with businesses across Birmingham and the wider West Midlands, including Sutton Coldfield, Erdington, Perry Barr, Edgbaston, Moseley, Kings Heath, Solihull, Smethwick, West Bromwich and Oldbury. Campaigns can target one district, the whole city or the wider region."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I start with SEO or Google Ads?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on how quickly you need enquiries, your budget and how much competition you face. Google Ads can bring traffic as soon as campaigns go live, while SEO builds visibility over time. Our guide on PPC or SEO first for Birmingham businesses explains how to decide."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you manage social media advertising in Birmingham?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We run Meta Ads on Facebook and Instagram for Birmingham businesses. If you're comparing social media agencies, our guide on choosing a social media agency in Birmingham lists what to ask."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens on the free strategy call?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We talk through your business, your customers and your goals, look at your current website, search visibility and any ad accounts you share with us, and outline the options we'd recommend. There's no obligation to go ahead."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you report on results?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You get a monthly report showing what we did and how your campaigns performed against the goals agreed at the start, such as enquiries, traffic or cost per lead, with what we plan to change next."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When can I contact Linkedo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Linkedo is open 24/7. Call +44 7927 969991, email info@linkedo.co.uk or book a free strategy call."
+      }
+    }
+  ]
 }
 
 const services = [
@@ -193,7 +283,7 @@ const services = [
   {
     iconName: "BarChart3",
     title: "Google Ads Management",
-    description: "PPC campaigns targeting Birmingham and West Midlands audiences with precision and maximum ROI.",
+    description: "PPC campaigns targeting Birmingham and West Midlands audiences set up around the searches your customers make.",
     href: "/google-ads",
   },
   {
@@ -221,7 +311,7 @@ const stats = [
   { icon: TrendingUp, value: "Local", label: "Birmingham & West Midlands focus" }]
 
 const trustBadges = [
-  "London-based agency",
+  "Open 24/7",
   "GDPR Compliant",
   "No Lock-In Contracts",
   "Transparent Pricing",
@@ -248,7 +338,7 @@ const coverageAreas = [
   },
   {
     name: "West Birmingham & Sandwell",
-    description: "Smethwick, West Bromwich, Oldbury — proven results for West Midlands manufacturing and trade businesses.",
+    description: "Smethwick, West Bromwich, Oldbury — digital marketing for West Midlands manufacturing and trade businesses.",
   },
 ]
 
@@ -269,7 +359,7 @@ const processSteps = [
   },
   {
     title: "Strategy & Proposal",
-    description: "We build a tailored digital marketing strategy with clear objectives, timelines, and projected outcomes for your business.",
+    description: "We build a tailored digital marketing strategy with clear objectives and priorities for your business.",
   },
   {
     title: "Implementation",
@@ -277,67 +367,34 @@ const processSteps = [
   },
   {
     title: "Reporting & Optimisation",
-    description: "You receive clear monthly reports. We continuously test and refine campaigns to maximise your ROI over time.",
+    description: "You receive clear monthly reports. We continuously test and refine campaigns against the agreed goals.",
   },
 ]
 
 const faqs = [
-  {
-    question: "Do you have an office in Birmingham?",
-    answer:
-      "We are a London-based agency serving clients remotely with clients across Birmingham and the West Midlands. We work fully remotely, delivering the same high-quality service to Birmingham businesses as we do to our London clients.",
-  },
-  {
-    question: "How long before I see results from SEO in Birmingham?",
-    answer: (
-      <>
-        SEO is a long-term strategy. Most Birmingham clients start seeing meaningful improvements in rankings and traffic within 3–6 months, with stronger results building over 6–12 months depending on competition and the current state of their website. If you are comparing agencies, read our guide on{" "}
-        <Link href="/blog/how-to-choose-an-seo-agency-in-birmingham" className="text-primary underline hover:text-primary/80">
-          how to choose an SEO agency in Birmingham
-        </Link>
-        .
-      </>
-    ) as unknown as string,
-  },
-  {
-    question: "Can you run Google Ads for a Birmingham business?",
-    answer:
-      "Absolutely. We manage Google Ads campaigns for businesses across Birmingham, targeting local searches such as 'near me' queries, specific Birmingham districts, and broader West Midlands audiences depending on your goals.",
-  },
-  {
-    question: "What industries do you serve in Birmingham?",
-    answer:
-      "We work with businesses across manufacturing, professional services, finance, real estate, healthcare, e-commerce, and hospitality — sectors well represented across the Birmingham and West Midlands economy.",
-  },
-  {
-    question: "Are there lock-in contracts?",
-    answer:
-      "No. We do not believe in long lock-in contracts. Our retained services run on rolling monthly agreements, giving Birmingham clients the flexibility to scale up, pause, or stop as their business needs change.",
-  },
-  {
-    question: "How much does digital marketing cost for a Birmingham business?",
-    answer:
-      "Pricing depends on the scope of services and the size of your campaigns. We offer transparent pricing and work with businesses of all sizes, from independent traders to established Birmingham companies. Contact us for a tailored quote.",
-  },
-  {
-    question: "Do you build websites for Birmingham businesses?",
-    answer:
-      "Yes. We design and develop professional websites for Birmingham businesses across all sectors. Our sites are built for speed, mobile performance, and conversion — and are optimised for local search from day one.",
-  },
-  {
-    question: "Is Linkedo GDPR compliant?",
-    answer:
-      "Yes. As a London-based agency, we operate fully in line with UK GDPR requirements. Our processes for data collection, storage, and campaign tracking are compliant and we can advise Birmingham clients on best practices for their own sites.",
-  },
+  { question: "Do you have an office in Birmingham?", answer: <>No. Linkedo works with Birmingham and West Midlands businesses remotely, by phone, email and video call, with one point of contact and monthly reporting. We're open 24/7 for enquiries.</> },
+  { question: "How long before I see results from SEO in Birmingham?", answer: <>SEO usually takes months rather than weeks. How long depends on how competitive your services are in Birmingham, how strong your website is today and how much content and technical work is needed. We'll explain what to expect for your site after the strategy call. If you're comparing agencies, read our guide on <Link href="/blog/how-to-choose-an-seo-agency-in-birmingham" className="text-primary hover:underline">how to choose an SEO agency in Birmingham</Link>.</> },
+  { question: "Can you run Google Ads for a Birmingham business?", answer: <>Yes. We manage <Link href="/google-ads" className="text-primary hover:underline">Google Ads</Link> campaigns for businesses across Birmingham, targeting local searches such as 'near me' queries, specific Birmingham districts and broader West Midlands audiences, depending on your goals.</> },
+  { question: "What industries do you serve in Birmingham?", answer: <>We work with businesses across manufacturing, professional services, finance, real estate, healthcare, e-commerce and hospitality — sectors well represented across the Birmingham and West Midlands economy.</> },
+  { question: "Are there lock-in contracts?", answer: <>No. We do not believe in long lock-in contracts. Our retained services run on rolling monthly agreements, giving Birmingham clients the flexibility to scale up, pause, or stop as their business needs change.</> },
+  { question: "How much does digital marketing cost for a Birmingham business?", answer: <>Pricing depends on the scope of services and the size of your campaigns. We offer transparent pricing and work with businesses of all sizes, from independent traders to established Birmingham companies. See <Link href="/pricing" className="text-primary hover:underline">our pricing</Link> or contact us for a tailored quote.</> },
+  { question: "Do you build websites for Birmingham businesses?", answer: <>Yes. We design and develop <Link href="/web-development" className="text-primary hover:underline">websites</Link> for Birmingham businesses across all sectors, built for speed, mobile use and enquiries, and set up for local search from the start.</> },
+  { question: "Is Linkedo GDPR compliant?", answer: <>Yes. We work in line with UK GDPR. Our processes for data collection, storage and campaign tracking are compliant, and we can advise Birmingham clients on good practice for their own sites.</> },
+  { question: "Do you work with businesses outside Birmingham city centre?", answer: <>Yes. We work with businesses across Birmingham and the wider West Midlands, including Sutton Coldfield, Erdington, Perry Barr, Edgbaston, Moseley, Kings Heath, Solihull, Smethwick, West Bromwich and Oldbury. Campaigns can target one district, the whole city or the wider region.</> },
+  { question: "Should I start with SEO or Google Ads?", answer: <>It depends on how quickly you need enquiries, your budget and how much competition you face. Google Ads can bring traffic as soon as campaigns go live, while SEO builds visibility over time. Our guide on <Link href="/blog/ppc-or-seo-first-birmingham" className="text-primary hover:underline">PPC or SEO first for Birmingham businesses</Link> explains how to decide.</> },
+  { question: "Do you manage social media advertising in Birmingham?", answer: <>Yes. We run <Link href="/meta-ads" className="text-primary hover:underline">Meta Ads</Link> on Facebook and Instagram for Birmingham businesses. If you're comparing social media agencies, our guide on <Link href="/blog/social-media-agency-birmingham-guide" className="text-primary hover:underline">choosing a social media agency in Birmingham</Link> lists what to ask.</> },
+  { question: "What happens on the free strategy call?", answer: <>We talk through your business, your customers and your goals, look at your current website, search visibility and any ad accounts you share with us, and outline the options we'd recommend. There's no obligation to go ahead.</> },
+  { question: "How do you report on results?", answer: <>You get a monthly report showing what we did and how your campaigns performed against the goals agreed at the start, such as enquiries, traffic or cost per lead, with what we plan to change next.</> },
+  { question: "When can I contact Linkedo?", answer: <>Linkedo is open 24/7. Call +44 7927 969991, email info@linkedo.co.uk or <Link href="/contact" className="text-primary hover:underline">book a free strategy call</Link>.</> },
 ]
 
 const ukBenefits = [
-  "London-based agency serving clients remotely across the UK",
+  "Working remotely with businesses across Birmingham, the West Midlands and the UK",
   "Deep understanding of UK business culture and buyer behaviour",
   "GDPR-compliant processes and data handling throughout",
   "GBP billing with no currency conversion fees",
   "24/7 availability for enquiries and support",
-  "No lock-in contracts — results-driven retention only",
+  "No lock-in contracts — rolling monthly agreements",
 ]
 
 export default function BirminghamPage() {
@@ -360,17 +417,14 @@ export default function BirminghamPage() {
                 <span className="text-sm font-medium text-primary uppercase tracking-wider">West Midlands, United Kingdom</span>
               </div>
               <h1 className="text-4xl lg:text-5xl xl:text-6xl font-bold text-foreground mb-6">
-                Birmingham &amp; West Midlands <span className="text-gradient-primary">Digital Marketing Agency</span> | Linkedo
+                Birmingham &amp; West Midlands <span className="text-gradient-primary">Digital Marketing Agency</span>
               </h1>
               <p className="text-lg text-muted-foreground mb-4 max-w-3xl">
-                Linkedo is a London-based digital marketing agency helping Birmingham businesses generate more leads,
-                improve search rankings, and grow revenue through proven SEO, Google Ads, Meta Ads, and web development
-                strategies.
+                Linkedo is a digital marketing agency helping Birmingham and West Midlands businesses win more enquiries through SEO, Google Ads, Meta Ads and web development.
               </p>
               <p className="text-base text-muted-foreground mb-8 max-w-3xl">
                 We work with businesses across the West Midlands — from the Colmore Business District and Brindleyplace
-                to Jewellery Quarter, Digbeth, and Edgbaston — delivering measurable digital results with no lock-in
-                contracts.
+                to Jewellery Quarter, Digbeth, and Edgbaston — with clear monthly reporting and no lock-in contracts.
               </p>
               {/* Trust badges */}
               <div className="flex flex-wrap gap-2 mb-8">
@@ -460,9 +514,7 @@ export default function BirminghamPage() {
                 Why Birmingham &amp; West Midlands Businesses Choose Linkedo
               </h2>
               <p className="text-muted-foreground mb-8">
-                As a London-based agency, we bring local accountability, cultural understanding, and proven digital
-                expertise to every Birmingham client we work with. No overseas handoffs, no timezone friction — just
-                straightforward, results-driven work.
+                We work with Birmingham clients remotely, with one point of contact, a clear plan and monthly reports. No overseas handoffs and no timezone friction.
               </p>
               <ul className="space-y-4">
                 {ukBenefits.map((benefit, i) => (
@@ -514,8 +566,8 @@ export default function BirminghamPage() {
                     <Building2 className="w-5 h-5 text-primary" />
                   </div>
                   <div>
-                    <p className="font-medium text-foreground">Registration</p>
-                    <p className="text-sm text-muted-foreground">London-Based Agency</p>
+                    <p className="font-medium text-foreground">How We Work</p>
+                    <p className="text-sm text-muted-foreground">Remote, by phone, email and video call</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
@@ -530,6 +582,20 @@ export default function BirminghamPage() {
                 </div>
               </div>
             </div>
+          </div>
+        </Section>
+
+        <Section title="How to Choose a Digital Marketing Agency in Birmingham">
+          <div className="max-w-3xl mx-auto space-y-5 text-muted-foreground">
+            <p>Whoever you speak to, ask the same questions:</p>
+            <ul className="list-disc pl-6 space-y-3">
+            <li><strong>Who will work on my account?</strong> You should know who your contact is and who does the work.</li>
+            <li><strong>What will you do in the first months?</strong> Ask for a plan with priorities, not a list of everything.</li>
+            <li><strong>How will you measure success?</strong> Agree goals that matter to your business, such as enquiries, sales or cost per lead.</li>
+            <li><strong>What's the contract?</strong> Check the notice period and who owns the website, ad accounts and data if you leave.</li>
+            <li><strong>Can I see the reports?</strong> Ask what a monthly report looks like before you sign.</li>
+            </ul>
+            <p>Linkedo works on rolling monthly agreements, with one point of contact and monthly reports. For SEO specifically, read our guide on <Link href="/blog/how-to-choose-an-seo-agency-in-birmingham" className="text-primary hover:underline">how to choose an SEO agency in Birmingham</Link>.</p>
           </div>
         </Section>
 
@@ -562,7 +628,7 @@ export default function BirminghamPage() {
         <Section
           eyebrow="Industries"
           title="Sectors We Serve in Birmingham"
-          description="We bring sector-specific knowledge and proven digital strategies to businesses across Birmingham's key industries."
+          description="We bring sector-specific knowledge and digital strategies to businesses across Birmingham's key industries."
         >
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {industries.map((industry) => (
@@ -592,16 +658,12 @@ export default function BirminghamPage() {
               </h2>
               <div className="space-y-6 text-muted-foreground">
                 <p>
-                  Birmingham is the UK&apos;s second-largest city and one of its fastest-growing business hubs. With the
-                  Colmore Business District evolving as a major financial and professional services centre, Brindleyplace
-                  attracting international brands, and Digbeth cementing its reputation as a creative and tech cluster,
-                  competition for online visibility has never been more intense.
+                  Birmingham is one of the UK's biggest business centres. The Colmore Business District is home to many financial and professional services firms, Brindleyplace mixes offices, bars and restaurants by the canals, and Digbeth is known for its creative and tech businesses. For all of them, being found online by the right customers matters.
                 </p>
                 <p>
                   Businesses in the Jewellery Quarter, Edgbaston, and across the wider West Midlands are increasingly
                   investing in SEO, Google Ads, and social media advertising to compete for the attention of both local
-                  and national buyers. The businesses that invest in digital now will be the ones that define their
-                  markets over the next decade.
+                  and national buyers.
                 </p>
                 <p>
                   Linkedo works with Birmingham businesses to build digital marketing strategies that reflect the
@@ -660,7 +722,7 @@ export default function BirminghamPage() {
         <Section
           eyebrow="Our Process"
           title="How We Work With Birmingham Businesses"
-          description="A clear, structured approach that delivers results without the complexity."
+          description="A clear, structured approach to planning and managing your marketing."
         >
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {processSteps.map((step, index) => (
@@ -675,13 +737,33 @@ export default function BirminghamPage() {
           </div>
         </Section>
 
-        {/* Testimonials */}
-        
+        <Section title="SEO, Google Ads or Social: Where to Start">
+          <div className="max-w-3xl mx-auto space-y-5 text-muted-foreground">
+            <ul className="list-disc pl-6 space-y-3">
+            <li><strong><Link href="/seo" className="text-primary hover:underline">SEO</Link></strong> builds visibility in Google over time, for searches such as your service plus "Birmingham" or a district name.</li>
+            <li><strong><Link href="/google-ads" className="text-primary hover:underline">Google Ads</Link></strong> puts you in front of people searching now, and you control the budget day by day.</li>
+            <li><strong><Link href="/meta-ads" className="text-primary hover:underline">Meta Ads</Link></strong> reach people on Facebook and Instagram by area and interest, before they search.</li>
+            <li><strong>A <Link href="/web-development" className="text-primary hover:underline">website</Link> that turns visits into enquiries</strong> makes every channel work harder.</li>
+            </ul>
+            <p>Not sure which comes first? Read <Link href="/blog/ppc-or-seo-first-birmingham" className="text-primary hover:underline">PPC or SEO first? A guide for Birmingham businesses</Link>, or bring the question to your free strategy call.</p>
+          </div>
+        </Section>
+
+        <Section title="Guides for Birmingham & West Midlands Businesses">
+          <div className="max-w-3xl mx-auto space-y-5 text-muted-foreground">
+            <ul className="list-disc pl-6 space-y-3">
+            <li><Link href="/blog/how-to-choose-an-seo-agency-in-birmingham" className="text-primary hover:underline">How to choose an SEO agency in Birmingham</Link></li>
+            <li><Link href="/blog/ppc-or-seo-first-birmingham" className="text-primary hover:underline">PPC or SEO first? A guide for Birmingham businesses</Link></li>
+            <li><Link href="/blog/social-media-agency-birmingham-guide" className="text-primary hover:underline">Social media agency Birmingham: how to choose</Link></li>
+            <li><Link href="/blog/digital-marketing-west-midlands-small-business-guide" className="text-primary hover:underline">Digital marketing in the West Midlands: small business guide</Link></li>
+            </ul>
+          </div>
+        </Section>
 
         {/* FAQs */}
-        <Section eyebrow="FAQ" title="Common Questions from Birmingham Businesses">
+        <Section id="faq" eyebrow="FAQ" title="Common Questions from Birmingham Businesses">
           <div className="max-w-3xl mx-auto">
-            <FAQAccordion items={faqs} />
+            <FAQAccordion items={faqs} forceMount />
           </div>
         </Section>
 
@@ -714,7 +796,7 @@ export default function BirminghamPage() {
                 </div>
                 <div>
                   <p className="font-semibold text-foreground mb-1">Email Us</p>
-                  <p className="text-sm text-muted-foreground">Send us your brief and we&apos;ll respond within one business day.</p>
+                  <p className="text-sm text-muted-foreground">Send us your brief to discuss your Birmingham project.</p>
                 </div>
               </div>
             </div>
