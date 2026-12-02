@@ -20,9 +20,9 @@ import {
   TrendingUp,
 } from "lucide-react"
 
-const title = "Leicester Digital Marketing Agency | Linkedo"
+const title = "Leicester Digital Marketing Agency | SEO, PPC, Web | Linkedo"
 const description =
-  "Linkedo is a London-based digital marketing agency serving Leicester. Expert SEO, Google Ads, Meta Ads & web development. Book a free strategy call today."
+  "Linkedo helps Leicester businesses with SEO, Google Ads (PPC), Meta Ads and websites. Open 24/7, no lock-in contracts, you own your Google Ads account."
 
 export const metadata: Metadata = {
   title,
@@ -70,29 +70,61 @@ const leicesterServiceSchema = {
   "@context": "https://schema.org",
   "@type": "Service",
   "@id": "https://linkedo.co.uk/leicester#service",
-  name: "Leicester Digital Marketing Services",
-  serviceType: "Digital Marketing",
-  description:
-    "London-based digital marketing agency serving Leicester and Leicestershire businesses with SEO, Google Ads, Meta Ads, and web development.",
-  url: "https://linkedo.co.uk/leicester",
-  provider: { "@id": "https://linkedo.co.uk/#organization" },
-  areaServed: [
-    { "@type": "City", name: "Leicester" },
-    { "@type": "AdministrativeArea", name: "Leicestershire" },
-    { "@type": "AdministrativeArea", name: "East Midlands" },
-    { "@type": "Country", name: "United Kingdom" },
-  ],
-  hasOfferCatalog: {
-    "@type": "OfferCatalog",
-    name: "Leicester Digital Marketing Services",
-    itemListElement: [
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Website Development", url: "https://linkedo.co.uk/web-development" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "SEO Services", url: "https://linkedo.co.uk/seo" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Google Ads Management", url: "https://linkedo.co.uk/google-ads" } },
-      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Meta Ads", url: "https://linkedo.co.uk/meta-ads" } },
-    ],
+  "name": "Leicester Digital Marketing Services",
+  "serviceType": "Digital Marketing",
+  "description": "Digital marketing for Leicester and Leicestershire businesses: SEO, Google Ads (PPC), Meta Ads and website development, delivered remotely with monthly reporting and no lock-in contracts.",
+  "url": "https://linkedo.co.uk/leicester",
+  "provider": {
+    "@id": "https://linkedo.co.uk/#organization"
   },
-  logo: "https://linkedo.co.uk/favicon.png",
+  "areaServed": [
+    {
+      "@type": "City",
+      "name": "Leicester"
+    },
+    {
+      "@type": "AdministrativeArea",
+      "name": "Leicestershire"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Leicester Digital Marketing Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Website Development",
+          "url": "https://linkedo.co.uk/web-development"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "SEO Services",
+          "url": "https://linkedo.co.uk/seo"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Google Ads Management",
+          "url": "https://linkedo.co.uk/google-ads"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Meta Ads",
+          "url": "https://linkedo.co.uk/meta-ads"
+        }
+      }
+    ]
+  }
 }
 
 const leicesterBreadcrumbSchema = {
@@ -106,68 +138,143 @@ const leicesterBreadcrumbSchema = {
 }
 
 const faqs = [
-  {
-    question: "How much do your digital marketing services cost for Leicester businesses?",
-    answer:
-      "Our pricing is tailored to your business size, goals, and the services required. We offer flexible, transparent GBP-based packages with no hidden fees — contact us for a free quote.",
-  },
-  {
-    question: "Which areas of Leicester do you cover?",
-    answer:
-      "We serve businesses across the whole of Leicester and Leicestershire, including the City Centre, Belgrave, Narborough Road, Oadby, Wigston, Braunstone, and all surrounding districts.",
-  },
-  {
-    question: "How long does SEO take to show results for a Leicester business?",
-    answer:
-      "Most Leicester clients begin seeing measurable improvements within 3 to 6 months. SEO is a long-term strategy, but we focus on quick wins alongside sustainable growth from day one.",
-  },
-  {
-    question: "Do you work with small businesses in Leicester?",
-    answer:
-      "Absolutely — we work with Leicester businesses of all sizes, from sole traders and startups to established SMEs and multi-location companies across Leicestershire.",
-  },
-  {
-    question: "Do I need to meet you in person or can we work remotely?",
-    answer:
-      "We work seamlessly with Leicester clients both remotely and in person. All onboarding, reporting, and strategy sessions can be handled fully online without any loss of service quality.",
-  },
-  {
-    question: "Can I run SEO and Google Ads at the same time for my Leicester business?",
-    answer:
-      "Yes — and we strongly recommend it. Combining SEO and Google Ads gives your Leicester business immediate paid visibility while building long-term organic search authority simultaneously.",
-  },
-  {
-    question: "Is Linkedo GDPR compliant?",
-    answer:
-      "Yes, Linkedo is fully GDPR compliant. All client data, campaign data, and website projects are handled in accordance with UK GDPR regulations, giving your Leicester business complete peace of mind.",
-  },
-  {
-    question: "How do I get started with Linkedo in Leicester?",
-    answer:
-      "Simply book a free strategy call or send us an email at info@linkedo.co.uk. We'll review your current digital presence and recommend the best approach for your Leicester business goals.",
-  },
+  { question: "How much do your digital marketing services cost for Leicester businesses?", answer: <>Every service on our <Link href="/pricing" className="text-primary hover:underline">pricing page</Link> shows a starting price, and only SEO is billed monthly. After a free call we confirm a written quote in GBP before any work starts. Your Google or Meta ad spend is set by you and is separate from our management fee.</> },
+  { question: "Which areas of Leicester do you cover?", answer: <>We serve businesses across the whole of Leicester and Leicestershire, including the City Centre, Belgrave, Narborough Road, Oadby, Wigston, Braunstone, and all surrounding districts.</> },
+  { question: "How long does SEO take to show results for a Leicester business?", answer: <>It depends on your website, your competitors and how much work is needed, so we don't promise a timescale. Your monthly report shows what was done and what changed. Our <Link href="/blog/how-to-choose-an-seo-agency-in-leicester" className="text-primary hover:underline">Leicester SEO agency checklist</Link> explains what a realistic plan looks like.</> },
+  { question: "Do you work with small businesses in Leicester?", answer: <>Yes. We work with Leicester businesses of all sizes, from sole traders and start-ups to established SMEs across Leicestershire. Many start with one service, such as Google Ads or SEO, and add others later.</> },
+  { question: "Do I need to meet you in person or can we work remotely?", answer: <>We work with Leicester clients remotely. Onboarding, strategy sessions and reporting all happen by phone, email and video call, so you don't need to travel anywhere.</> },
+  { question: "Can I run SEO and Google Ads at the same time for my Leicester business?", answer: <>Yes. Google Ads can bring enquiries while SEO work builds up, and the search terms report from your ads shows which keywords are worth targeting in your SEO plan.</> },
+  { question: "Is Linkedo GDPR compliant?", answer: <>We handle client data, campaign data and website projects in line with UK GDPR. Our <Link href="/privacy" className="text-primary hover:underline">privacy policy</Link> explains how we use and protect personal data.</> },
+  { question: "How do I get started with Linkedo in Leicester?", answer: <>Book a free strategy call, email info@linkedo.co.uk or call +44 7927 969991. We'll look at your current website, ads and search visibility and suggest where to start.</> },
+  { question: "Do you manage PPC for Leicester businesses?", answer: <>Yes. We plan, build and manage Google Ads campaigns, including Search, Shopping and Performance Max where they fit your goal, with conversion tracking agreed before launch. See <Link href="/google-ads" className="text-primary hover:underline">Google Ads management</Link> for what's included.</> },
+  { question: "Who owns my Google Ads account?", answer: <>You do. The account and its data stay with your business, we work with the access you give us, and if you ever move to another agency your history stays with you.</> },
+  { question: "What is AEO, and does my Leicester business need it?", answer: <>AEO (answer engine optimisation) means making your pages easy for AI answer tools and search features to understand and quote. It builds on normal SEO rather than replacing it. Our <Link href="/blog/aeo-for-leicester-businesses" className="text-primary hover:underline">AEO guide for Leicester businesses</Link> explains what the work involves and what to ask an agency.</> },
+  { question: "Do you have an office in Leicester?", answer: <>No. Linkedo works with Leicester and Leicestershire businesses remotely, by phone, email and video call, so there is no Leicester office to visit.</> },
+  { question: "When can I contact Linkedo?", answer: <>Linkedo is open 24/7. Email info@linkedo.co.uk, call +44 7927 969991 or book a free strategy call at a time that suits you.</> },
 ]
 
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: faqs.map((f) => ({
-    "@type": "Question",
-    name: f.question,
-    acceptedAnswer: { "@type": "Answer", text: f.answer },
-  })),
+  "@id": "https://linkedo.co.uk/leicester#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much do your digital marketing services cost for Leicester businesses?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every service on our pricing page shows a starting price, and only SEO is billed monthly. After a free call we confirm a written quote in GBP before any work starts. Your Google or Meta ad spend is set by you and is separate from our management fee."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which areas of Leicester do you cover?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We serve businesses across the whole of Leicester and Leicestershire, including the City Centre, Belgrave, Narborough Road, Oadby, Wigston, Braunstone, and all surrounding districts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does SEO take to show results for a Leicester business?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends on your website, your competitors and how much work is needed, so we don't promise a timescale. Your monthly report shows what was done and what changed. Our Leicester SEO agency checklist explains what a realistic plan looks like."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you work with small businesses in Leicester?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We work with Leicester businesses of all sizes, from sole traders and start-ups to established SMEs across Leicestershire. Many start with one service, such as Google Ads or SEO, and add others later."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need to meet you in person or can we work remotely?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We work with Leicester clients remotely. Onboarding, strategy sessions and reporting all happen by phone, email and video call, so you don't need to travel anywhere."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I run SEO and Google Ads at the same time for my Leicester business?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Google Ads can bring enquiries while SEO work builds up, and the search terms report from your ads shows which keywords are worth targeting in your SEO plan."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Linkedo GDPR compliant?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We handle client data, campaign data and website projects in line with UK GDPR. Our privacy policy explains how we use and protect personal data."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I get started with Linkedo in Leicester?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Book a free strategy call, email info@linkedo.co.uk or call +44 7927 969991. We'll look at your current website, ads and search visibility and suggest where to start."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you manage PPC for Leicester businesses?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. We plan, build and manage Google Ads campaigns, including Search, Shopping and Performance Max where they fit your goal, with conversion tracking agreed before launch. See Google Ads management for what's included."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who owns my Google Ads account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You do. The account and its data stay with your business, we work with the access you give us, and if you ever move to another agency your history stays with you."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is AEO, and does my Leicester business need it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "AEO (answer engine optimisation) means making your pages easy for AI answer tools and search features to understand and quote. It builds on normal SEO rather than replacing it. Our AEO guide for Leicester businesses explains what the work involves and what to ask an agency."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you have an office in Leicester?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Linkedo works with Leicester and Leicestershire businesses remotely, by phone, email and video call, so there is no Leicester office to visit."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When can I contact Linkedo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Linkedo is open 24/7. Email info@linkedo.co.uk, call +44 7927 969991 or book a free strategy call at a time that suits you."
+      }
+    }
+  ]
 }
 
 const trustBadges = [
-  "London-Based Agency",
+  "Open 24/7",
   "GDPR Compliant",
   "GBP Billing",
-  "Leicester-Based Support",
+  "Remote Support",
   "No Lock-in Contracts",
 ]
 
 const stats = [
-  { icon: Users, value: "150+", label: "Campaigns delivered across SEO, Ads & Web Projects" },
+  { icon: Users, value: "Month to month", label: "No long contracts" },
   { icon: MapPin, value: "Leicester", label: "City centre to surrounding Leicestershire districts" }]
 
 const services = [
@@ -186,7 +293,7 @@ const services = [
   {
     iconName: "BarChart3",
     title: "Google Ads Management in Leicester",
-    description: "Data-driven Google Ads campaigns that deliver measurable ROI for Leicester businesses.",
+    description: "Google Ads (PPC) campaigns with conversion tracking, run in an account your business owns.",
     href: "/google-ads",
   },
   {
@@ -222,17 +329,17 @@ const benefits = [
   {
     icon: "🔓",
     title: "No Lock-in Contracts",
-    text: "We earn your business every month through results, not lengthy contracts. You stay because it's working, not because you're tied in.",
+    text: "Work month to month and review the plan whenever your business changes.",
   },
   {
     icon: "🏛️",
-    title: "London-Based Agency",
-    text: "Linkedo is fully based in London, giving Leicester clients complete confidence in our legitimacy and accountability.",
+    title: "Open 24/7",
+    text: "Send a question or book a call whenever it suits your working day.",
   },
   {
     icon: "📞",
-    title: "Dedicated Leicester-Based Support",
-    text: "You'll always have direct access to your account manager — no call centres, no overseas handoffs, just responsive UK-based support.",
+    title: "Direct Contact",
+    text: "You speak to the people doing the work, by phone, email or video call.",
   },
 ]
 
@@ -265,11 +372,11 @@ const coverageAreas = [
 ]
 
 const industries = [
-  { icon: "🧵", name: "Textile & Fashion", description: "Helping Leicester's world-renowned textile and fashion businesses grow their digital presence." },
+  { icon: "🧵", name: "Textile & Fashion", description: "Helping Leicester's textile and fashion businesses grow their digital presence." },
   { icon: "💼", name: "Finance & Professional Services", description: "Generating high-quality leads for Leicester accountants, consultants, and financial advisers." },
   { icon: "🏠", name: "Real Estate & Property", description: "Driving enquiries and visibility for Leicester estate agents and property developers." },
   { icon: "🏥", name: "Healthcare & Clinics", description: "Connecting Leicester clinics, dentists, and healthcare providers with local patients." },
-  { icon: "🛒", name: "E-Commerce & Retail", description: "Scaling online sales for Leicester-based retailers through SEO, Ads, and conversion optimisation." },
+  { icon: "🛒", name: "E-Commerce & Retail", description: "Scaling online sales for retailers in Leicester through SEO, Ads, and conversion optimisation." },
   { icon: "🍽️", name: "Hospitality & Food & Beverage", description: "Increasing bookings and footfall for Leicester restaurants, cafés, and hospitality businesses." },
 ]
 
@@ -295,7 +402,7 @@ const processSteps = [
   {
     title: "Execution & Implementation",
     description:
-      "Our team delivers your strategy with precision — from website builds and SEO to paid ad campaigns across Leicester.",
+      "We carry out the agreed work — from website builds and SEO to paid ad campaigns across Leicester.",
   },
   {
     title: "Reporting & Optimisation",
@@ -358,11 +465,10 @@ export default function LeicesterPage() {
         </Section>
 
         {/* About + Stats */}
-        <Section eyebrow="About Linkedo in Leicester" title="A London-based digital marketing agency Serving Leicester Businesses">
+        <Section eyebrow="About Linkedo in Leicester" title="A Digital Marketing Agency for Leicester Businesses">
           <div className="max-w-4xl mx-auto text-muted-foreground mb-12 text-center">
             <p>
-              Linkedo is a London-Based Agency digital marketing agency helping Leicester businesses generate
-              more leads, increase visibility, and grow revenue online. We work with B2B companies and service providers
+              Linkedo is a digital marketing agency helping Leicester businesses get found online and turn more searches into enquiries. We work with B2B companies and service providers
               across Leicester and the wider Leicestershire area.
             </p>
           </div>
@@ -397,12 +503,10 @@ export default function LeicesterPage() {
           </div>
         </Section>
 
-        {/* Why UK-based */}
-        <Section eyebrow="Why Choose Us" title="Why Work With a London-based agency">
+        {/* Why Choose */}
+        <Section eyebrow="Why Choose Us" title="What Leicester Clients Get From Linkedo">
           <p className="text-muted-foreground max-w-3xl mb-12 mx-auto text-center">
-            Leicester businesses deserve a digital marketing partner that understands the local market, operates
-            transparently, and delivers measurable results. Linkedo is fully UK-based, GDPR compliant, and
-            committed to growing your business without lock-in contracts.
+            Leicester businesses deserve a digital marketing partner that understands the local market and is open about the work it does. Linkedo works in line with UK GDPR and doesn't tie you into long contracts.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
             {benefits.map((b) => (
@@ -417,9 +521,9 @@ export default function LeicesterPage() {
             ))}
           </div>
 
-          {/* Leicester Presence card */}
+          {/* Leicester service-area card */}
           <div className="max-w-4xl mx-auto bg-card/50 border border-border/50 rounded-2xl p-8">
-            <h3 className="text-xl font-semibold text-foreground mb-6 text-center">Our Leicester Presence</h3>
+            <h3 className="text-xl font-semibold text-foreground mb-6 text-center">How We Support Leicester Businesses</h3>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               <div className="flex items-start gap-4">
                 <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
@@ -444,11 +548,25 @@ export default function LeicesterPage() {
                   <Building2 className="w-5 h-5 text-primary" />
                 </div>
                 <div>
-                  <p className="font-medium text-foreground">Registration</p>
-                  <p className="text-sm text-muted-foreground">London-Based Agency</p>
+                  <p className="font-medium text-foreground">How We Work</p>
+                  <p className="text-sm text-muted-foreground">Remote, by phone, email and video call</p>
                 </div>
               </div>
             </div>
+          </div>
+        </Section>
+
+        <Section title="Google Ads (PPC) for Leicester Businesses: How We Run It">
+          <div className="max-w-3xl mx-auto space-y-5 text-muted-foreground">
+            <p>Paid search is often the quickest way for a Leicester business to appear for the searches that matter. Here is how we handle it:</p>
+            <ul className="list-disc pl-6 space-y-3">
+            <li><strong>Audit first.</strong> We review your existing account, or plan a new one, before any budget is spent: tracking, keywords, structure and wasted spend.</li>
+            <li><strong>Tracking agreed before launch.</strong> We agree which actions count as real enquiries, calls or sales, so reports don't count a page view as a lead.</li>
+            <li><strong>Targeted to where you work.</strong> Campaigns are set to Leicester and the Leicestershire towns you actually serve, and to the hours you can take enquiries.</li>
+            <li><strong>Your account, your data.</strong> Your business owns the Google Ads account; if you ever move agency, the history stays with you.</li>
+            <li><strong>Your budget, our fee.</strong> Your ad spend with Google is set by you and is separate from our management fee, which is listed on our <Link href="/pricing" className="text-primary hover:underline">pricing page</Link>.</li>
+            </ul>
+            <p>More detail is on our <Link href="/google-ads" className="text-primary hover:underline">Google Ads management</Link> page.</p>
           </div>
         </Section>
 
@@ -489,7 +607,7 @@ export default function LeicesterPage() {
         <Section
           eyebrow="Our Expertise"
           title="Leicester Industries We Work With"
-          description="Leicester has one of the UK's most diverse and dynamic business economies, from its historic textile trade to its growing professional services sector. We deliver tailored digital marketing strategies that speak directly to your industry and local audience."
+          description="Leicester's business mix runs from its historic textile trade to a growing professional services sector. We deliver tailored digital marketing strategies that speak directly to your industry and local audience."
         >
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
             {industries.map((industry) => (
@@ -508,7 +626,7 @@ export default function LeicesterPage() {
           <p className="text-center text-sm text-muted-foreground">
             Not sure which category your business falls into?{" "}
             <Link href="/contact" className="text-primary hover:underline">
-              Contact our Leicester team
+              Contact our team
             </Link>{" "}
             — we&apos;ll create a strategy built around your specific industry and goals.
           </p>
@@ -518,7 +636,7 @@ export default function LeicesterPage() {
         <Section
           eyebrow="Local Insight"
           title="We Know Leicester's Business Landscape Inside Out"
-          description="Leicester is one of the UK's most diverse cities, with thriving commercial zones spanning the City Centre, Highcross, Haymarket, Narborough Road, the Golden Mile, and Jewry Wall. Each area has its own audience, competition, and search behaviour — and we build hyper-local digital strategies that reflect that. Whether you're a city centre professional service or a Belgrave Road retailer, Linkedo helps you get found by the right people."
+          description="Leicester's commercial areas are very different from each other, from the City Centre, Highcross and Haymarket to Narborough Road, the Golden Mile and Jewry Wall. Each area has its own audience, competition, and search behaviour — and we build hyper-local digital strategies that reflect that. Whether you're a city centre professional service or a Belgrave Road retailer, Linkedo helps you get found by the right people."
           gradient
         >
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
@@ -535,11 +653,17 @@ export default function LeicesterPage() {
           </div>
         </Section>
 
+        <Section title="Being Found in AI Answers as Well as Google">
+          <div className="max-w-3xl mx-auto space-y-5 text-muted-foreground">
+            <p>More people now ask AI tools and search features for recommendations before they click a website. Answer engine optimisation (AEO) builds on SEO: clear answers to the questions your customers ask, consistent business details across the web, and pages that search engines and AI tools can read easily. We include this in our <Link href="/seo" className="text-primary hover:underline">SEO work</Link> rather than selling it as a separate product, and we don't promise placements in AI answers, because nobody controls them. Our <Link href="/blog/aeo-for-leicester-businesses" className="text-primary hover:underline">AEO guide for Leicester businesses</Link> explains what the work involves and what to ask any agency that offers it.</p>
+          </div>
+        </Section>
+
         {/* Process */}
         <Section
           eyebrow="Our Process"
           title="How We Work With Leicester Businesses"
-          description="We follow a clear, structured process to ensure every Leicester client receives a strategy that is data-driven, locally optimised, and built for long-term growth."
+          description="We follow a clear, structured process to ensure every Leicester client receives a plan built around their market, their customers and their goals."
         >
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {processSteps.map((step, index) => (
@@ -554,13 +678,20 @@ export default function LeicesterPage() {
           </div>
         </Section>
 
-        {/* Testimonials */}
-        
+        <Section title="Leicester Guides From Linkedo">
+          <div className="max-w-3xl mx-auto space-y-5 text-muted-foreground">
+            <ul className="list-disc pl-6 space-y-3">
+            <li><Link href="/blog/how-to-choose-an-seo-agency-in-leicester" className="text-primary hover:underline">How to choose an SEO agency in Leicester: a 2026 checklist</Link></li>
+            <li><Link href="/blog/aeo-for-leicester-businesses" className="text-primary hover:underline">What AEO is and how to choose an AEO agency in Leicester</Link></li>
+            <li><Link href="/blog/meta-ads-vs-google-ads" className="text-primary hover:underline">Meta Ads vs Google Ads: which is right for you?</Link></li>
+            </ul>
+          </div>
+        </Section>
 
         {/* FAQs */}
-        <Section eyebrow="FAQs" title="Frequently Asked Questions About Our Leicester Services">
+        <Section id="faq" eyebrow="FAQs" title="Frequently Asked Questions About Our Leicester Services">
           <div className="max-w-3xl mx-auto">
-            <FAQAccordion items={faqs} />
+            <FAQAccordion items={faqs} forceMount />
           </div>
         </Section>
 
@@ -576,12 +707,10 @@ export default function LeicesterPage() {
               </h2>
               <div className="space-y-4 text-muted-foreground max-w-2xl mx-auto">
                 <p>
-                  Leicester&apos;s digital marketplace is more competitive than ever — and the businesses investing in
-                  SEO, paid ads, and professional web presence today are the ones dominating tomorrow. Now is the right
-                  time to act.
+                  Weighing up SEO, Google Ads or a new website for your Leicester business? Start with a free strategy call and we'll tell you honestly where we'd begin.
                 </p>
                 <p>
-                  Linkedo is ready to build a results-driven digital marketing strategy tailored specifically to your
+                  Linkedo will build a digital marketing plan tailored specifically to your
                   Leicester business, audience, and goals. Let&apos;s start with a free, no-obligation strategy call.
                 </p>
               </div>
