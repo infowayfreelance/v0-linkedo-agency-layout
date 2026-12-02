@@ -1,18 +1,18 @@
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Free UTM Builder | Google Analytics Campaign URL Generator",
+  title: "Free UTM Builder for GA4 Campaign URLs | Linkedo",
   description:
-    "Create free UTM tracking URLs for Google Analytics and GA4. Add source, medium, campaign, term and content to track marketing campaigns accurately.",
+    "Free UTM builder: add source, medium and campaign tags to any link and see where clicks show up in GA4. Naming tips, examples and FAQs by Linkedo.",
   alternates: { canonical: "/utm-builder" },
   robots: {
     index: true,
     follow: true,
   },
   openGraph: {
-    title: "Free UTM Builder | Google Analytics Campaign URL Generator",
+    title: "Free UTM Builder for GA4 Campaign URLs | Linkedo",
     description:
-      "Create free UTM tracking URLs for Google Analytics and GA4. Add source, medium, campaign, term and content to track marketing campaigns accurately.",
+      "Free UTM builder: add source, medium and campaign tags to any link and see where clicks show up in GA4. Naming tips, examples and FAQs by Linkedo.",
     url: "https://linkedo.co.uk/utm-builder",
     siteName: "Linkedo",
     images: [
@@ -28,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Free UTM Builder | Google Analytics Campaign URL Generator",
+    title: "Free UTM Builder for GA4 Campaign URLs | Linkedo",
     description:
-      "Create free UTM tracking URLs for Google Analytics and GA4. Add source, medium, campaign, term and content to track marketing campaigns accurately.",
+      "Free UTM builder: add source, medium and campaign tags to any link and see where clicks show up in GA4. Naming tips, examples and FAQs by Linkedo.",
     images: ["/og-image.jpg"],
   },
 }
