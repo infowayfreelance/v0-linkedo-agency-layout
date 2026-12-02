@@ -87,7 +87,7 @@ const blogPosts = [
     category: "SEO",
     categoryColor: "text-primary",
     readTime: "7 min read",
-    image: "/seo-analytics-dashboard.png",
+    image: "/seo-analytics-dashboard.webp",
     href: "/blog/how-to-choose-an-seo-agency-in-birmingham",
   },
   {
@@ -96,7 +96,7 @@ const blogPosts = [
     category: "SEO",
     categoryColor: "text-primary",
     readTime: "12 min read",
-    image: "/blog/what-is-ai-seo/ai-seo-hero.png",
+    image: "/blog/what-is-ai-seo/ai-seo-hero.webp",
     href: "/blog/what-is-ai-seo",
   },
   {

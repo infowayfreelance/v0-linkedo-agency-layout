@@ -123,7 +123,7 @@ const blogPosts = [
     category: "SEO",
     date: "2026-09-20",
     readTime: "12 min read",
-    image: "/blog/what-is-ai-seo/ai-seo-hero.png",
+    image: "/blog/what-is-ai-seo/ai-seo-hero.webp",
   },
   {
     slug: "seo-trends-2026",
@@ -152,7 +152,7 @@ const blogPosts = [
     category: "SEO",
     date: "2026-11-12",
     readTime: "7 min read",
-    image: "/seo-analytics-dashboard.png",
+    image: "/seo-analytics-dashboard.webp",
   },
   {
     slug: "how-to-choose-an-seo-agency-in-newcastle",
