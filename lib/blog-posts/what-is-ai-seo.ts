@@ -436,7 +436,7 @@ export const aiSeoPost = {
   category: "SEO",
   date: "2026-09-20",
   readTime: "12 min read",
-  image: "/blog/what-is-ai-seo/ai-seo-hero.png",
+  image: "/blog/what-is-ai-seo/ai-seo-hero.webp",
   author: {
     name: "Junaid Mazhar",
     role: "SEO Director",

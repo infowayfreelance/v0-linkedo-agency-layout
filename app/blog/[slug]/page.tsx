@@ -71,13 +71,13 @@ const relatedPosts = [
     slug: "what-is-ai-seo",
     title: "What Is AI SEO: A Practical Guide for UK Small Businesses in 2026",
     category: "SEO",
-    image: "/blog/what-is-ai-seo/ai-seo-hero.png",
+    image: "/blog/what-is-ai-seo/ai-seo-hero.webp",
   },
   {
     slug: "how-to-choose-an-seo-agency-in-birmingham",
     title: "How to Choose an SEO Agency in Birmingham: A Practical UK Checklist",
     category: "SEO",
-    image: "/seo-analytics-dashboard.png",
+    image: "/seo-analytics-dashboard.webp",
   },
 ]
 

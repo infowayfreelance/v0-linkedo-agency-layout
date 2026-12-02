@@ -73,7 +73,7 @@ export const birminghamSeoAgencyPost = {
   category: "SEO",
   date: "2026-11-12",
   readTime: "7 min read",
-  image: "/seo-analytics-dashboard.png",
+  image: "/seo-analytics-dashboard.webp",
   content: parseMarkdown(String.raw`Last updated: 12 November 2026
 
 Search for "SEO agency Birmingham" and the results blur together. Several of the pages we checked in November 2026 were directories, and some covered Birmingham, Alabama. A wrong pick costs you months and a monthly retainer.

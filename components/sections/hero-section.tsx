@@ -78,20 +78,14 @@ export function HeroSection({ onBookCall }: HeroSectionProps) {
           <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             {/* Left: Text content */}
             <div className="text-center lg:text-left">
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5 }}
-              >
+              <motion.div initial={false}>
                 <Chip variant="primary" className="mb-6">
                   Trusted by 100+ UK Businesses
                 </Chip>
               </motion.div>
 
               <motion.h1
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.1 }}
+                initial={false}
                 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground mb-6 text-balance font-[family-name:var(--font-jost)]"
               >
                 Digital Marketing Agency UK That{" "}
@@ -99,9 +93,7 @@ export function HeroSection({ onBookCall }: HeroSectionProps) {
               </motion.h1>
 
               <motion.p
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.2 }}
+                initial={false}
                 className="text-base sm:text-lg lg:text-xl text-muted-foreground mb-8 max-w-xl mx-auto lg:mx-0 text-pretty leading-relaxed"
               >
                 Linkedo helps B2B and B2C businesses across the UK grow through SEO, web design,
