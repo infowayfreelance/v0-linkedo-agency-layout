@@ -20,9 +20,9 @@ import {
   TrendingUp,
 } from "lucide-react"
 
-const title = "Digital Marketing Agency Sheffield | Linkedo"
+const title = "Digital Marketing Agency Sheffield & South Yorkshire"
 const description =
-  "Linkedo offers SEO, Google Ads, Meta Ads & web development in Sheffield. UK-based, no lock-in contracts. Book a free strategy call today."
+  "Linkedo is a digital marketing agency for Sheffield and South Yorkshire: SEO, Google Ads, Meta Ads, content and websites. Open 24/7, no lock-in."
 
 export const metadata: Metadata = {
   title,
@@ -73,7 +73,7 @@ const sheffieldServiceSchema = {
   name: "Sheffield Digital Marketing Services",
   serviceType: "Digital Marketing",
   description:
-    "London-based digital marketing agency serving Sheffield and South Yorkshire businesses with SEO, Google Ads, Meta Ads, and web development.",
+    "Digital marketing for Sheffield and South Yorkshire businesses: SEO, content marketing, Google Ads, Meta Ads and web development, delivered remotely by Linkedo.",
   url: "https://linkedo.co.uk/sheffield",
   provider: { "@id": "https://linkedo.co.uk/#organization" },
   areaServed: [
@@ -90,9 +90,9 @@ const sheffieldServiceSchema = {
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "SEO Services", url: "https://linkedo.co.uk/seo" } },
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Google Ads Management", url: "https://linkedo.co.uk/google-ads" } },
       { "@type": "Offer", itemOffered: { "@type": "Service", name: "Meta Ads", url: "https://linkedo.co.uk/meta-ads" } },
+      { "@type": "Offer", itemOffered: { "@type": "Service", name: "Content Marketing", url: "https://linkedo.co.uk/services" } },
     ],
   },
-  logo: "https://linkedo.co.uk/favicon.png",
 }
 
 const sheffieldBreadcrumbSchema = {
