@@ -186,15 +186,15 @@ const faqSchema = {
 };
 
 const trustBadges = [
-  "London-Based Agency",
+  "Open 24/7",
   "GDPR Compliant",
   "GBP Billing",
-  "Sheffield-Based Support",
+  "Remote Support",
   "No Lock-in Contracts",
 ]
 
 const stats = [
-  { icon: Users, value: "150+", label: "Campaigns delivered across SEO, Ads & Web Development" },
+  { icon: Users, value: "One team", label: "Web, SEO, ads and content" },
   { icon: MapPin, value: "Sheffield", label: "Serving businesses across all key Sheffield districts" }]
 
 const services = [
@@ -234,32 +234,32 @@ const benefits = [
   {
     icon: "📊",
     title: "Transparent Reporting",
-    text: "You receive clear, jargon-free reports every month so you always know exactly how your campaigns are performing.",
+    text: "You receive clear, jargon-free reports every month so you can review the work and agree what to focus on next.",
   },
   {
     icon: "🔓",
     title: "No Lock-in Contracts",
-    text: "We earn your business every month. Cancel anytime — we're confident our results will speak for themselves.",
+    text: "No long-term lock-in contracts. We agree the work and next steps with you clearly.",
   },
   {
     icon: "🔒",
-    title: "UK-based & GDPR Compliant",
-    text: "Linkedo is based in London and fully compliant with UK GDPR — giving Sheffield businesses complete peace of mind.",
+    title: "GDPR Compliant",
+    text: "Campaign and website data is handled in line with UK GDPR.",
   },
   {
     icon: "👥",
-    title: "Dedicated Sheffield-Based Support",
-    text: "You'll have a direct point of contact familiar with the Sheffield market, available during UK business hours.",
+    title: "Open 24/7",
+    text: "Ask a question or book a call at any time, and speak to the people doing your work.",
   },
   {
     icon: "💷",
-    title: "GBP Billing — No Currency Surprises",
-    text: "All invoices are issued in British Pounds with no hidden international fees or currency conversion costs.",
+    title: "GBP Billing",
+    text: "Invoices are issued in British Pounds.",
   },
   {
     icon: "🎯",
-    title: "Full-Service Digital Expertise",
-    text: "From SEO and paid ads to web development and security, we manage every aspect of your digital presence under one roof.",
+    title: "Connected Digital Services",
+    text: "Website development, SEO, paid ads and content can be planned around the same business priorities.",
   },
 ]
 
@@ -293,11 +293,11 @@ const coverageAreas = [
 
 const industries = [
   { icon: "⚙️", name: "Steel & Advanced Manufacturing", description: "We help Sheffield's manufacturing firms build a credible online presence and generate B2B leads digitally." },
-  { icon: "💼", name: "Finance & Professional Services", description: "Targeted SEO and paid media strategies for Sheffield-based accountants, consultants, and financial advisors." },
+  { icon: "💼", name: "Finance & Professional Services", description: "Targeted SEO and paid media strategies for accountants serving Sheffield, consultants, and financial advisors." },
   { icon: "🏠", name: "Real Estate & Property", description: "We drive qualified buyer and tenant enquiries for Sheffield estate agents and property developers." },
   { icon: "⚖️", name: "Legal Services", description: "High-intent SEO and Google Ads campaigns that connect Sheffield solicitors and law firms with local clients." },
   { icon: "🏥", name: "Healthcare & Clinics", description: "GDPR-compliant digital marketing for Sheffield clinics, private practices, and healthcare providers." },
-  { icon: "🛒", name: "E-Commerce & Retail", description: "We grow online revenue for Sheffield-based retailers through SEO, Meta Ads, and conversion-focused web design." },
+  { icon: "🛒", name: "E-Commerce & Retail", description: "We grow online revenue for retailers serving Sheffield through SEO, Meta Ads, and conversion-focused web design." },
   { icon: "🍽️", name: "Hospitality & Tourism", description: "Visibility-driven campaigns that attract guests, diners, and visitors to Sheffield's hospitality businesses." },
 ]
 
@@ -318,17 +318,17 @@ const processSteps = [
   {
     title: "Strategy & Planning",
     description:
-      "Based on our findings, we build a bespoke digital marketing strategy aligned to your goals and the Sheffield market. Every tactic is prioritised by impact, timeline, and return on investment.",
+      "Based on our findings, we build a bespoke digital marketing strategy aligned to your goals and the Sheffield market. We agree the priorities, scope and measures before work begins.",
   },
   {
     title: "Execution & Implementation",
     description:
-      "Our specialists get to work — whether that's building your website, launching ad campaigns, or optimising your Sheffield SEO. All activity is delivered on time, on brief, and to the highest technical standard.",
+      "Our specialists get to work — whether that's building your website, launching ad campaigns, or improving your Sheffield SEO. We carry out the agreed work and keep you informed as it progresses.",
   },
   {
     title: "Reporting & Optimisation",
     description:
-      "You receive clear monthly reports tracking every key metric that matters to your business. We continuously refine and optimise based on real data to ensure sustained growth over time.",
+      "You receive clear monthly reports on the measures agreed for your business, and we review the next steps together.",
   },
 ]
 
@@ -355,8 +355,7 @@ export default function SheffieldPage() {
               <span className="text-gradient-primary">Sheffield&apos;s</span> Trusted Digital Marketing Agency — Linkedo
             </h1>
             <p className="text-lg text-muted-foreground mb-8 max-w-3xl">
-              Helping Sheffield businesses grow online with expert SEO, paid ads, and high-converting websites — backed
-              by a London-based agency with no lock-in contracts.
+              Helping Sheffield and South Yorkshire businesses grow online with SEO, paid ads, content and websites — month to month, with no lock-in contracts.
             </p>
             <div className="flex flex-wrap gap-2 mb-8">
               {trustBadges.map((badge) => (
@@ -390,9 +389,7 @@ export default function SheffieldPage() {
         <Section eyebrow="About Linkedo in Sheffield" title="A Digital Marketing Agency Sheffield Businesses Can Rely On">
           <div className="max-w-4xl mx-auto text-muted-foreground mb-12 text-center">
             <p>
-              Linkedo is a London-Based Agency digital marketing agency serving businesses across Sheffield
-              and South Yorkshire. We combine technical expertise with local market knowledge to deliver measurable
-              results.
+              Linkedo is a digital marketing agency working with businesses across Sheffield and South Yorkshire. We combine technical SEO, paid ads and web development with research into how Sheffield customers search.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
@@ -426,12 +423,10 @@ export default function SheffieldPage() {
           </div>
         </Section>
 
-        {/* Why UK-based */}
-        <Section eyebrow="Why Choose Us" title="Why Work With a London-based agency">
+        {/* Why Linkedo */}
+        <Section eyebrow="Why Choose Us" title="What Working With Linkedo Looks Like">
           <p className="text-muted-foreground max-w-3xl mb-12 mx-auto text-center">
-            Sheffield businesses deserve an agency that understands both the local market and the wider UK digital
-            landscape. Linkedo is fully UK-based, GDPR compliant, and built to deliver accountable, results-driven
-            marketing — with no hidden fees and no lock-in contracts.
+            Sheffield businesses deserve an agency that understands both the local market and the wider UK digital landscape. Linkedo works in line with UK GDPR, reports on the work every month and doesn't tie you into long contracts.
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
             {benefits.map((b) => (
@@ -465,7 +460,7 @@ export default function SheffieldPage() {
                 </div>
                 <div>
                   <p className="font-medium text-foreground">Time Zone</p>
-                  <p className="text-sm text-muted-foreground">GMT / BST — UK Business Hours</p>
+                  <p className="text-sm text-muted-foreground">GMT / BST — open 24/7</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
@@ -473,8 +468,8 @@ export default function SheffieldPage() {
                   <Building2 className="w-5 h-5 text-primary" />
                 </div>
                 <div>
-                  <p className="font-medium text-foreground">Registration</p>
-                  <p className="text-sm text-muted-foreground">London-Based Agency</p>
+                  <p className="font-medium text-foreground">How We Work</p>
+                  <p className="text-sm text-muted-foreground">Remote, by phone, email and video call</p>
                 </div>
               </div>
             </div>
@@ -547,7 +542,7 @@ export default function SheffieldPage() {
         <Section
           eyebrow="Local Insight"
           title="We Understand How Sheffield Businesses Operate Online"
-          description="Sheffield is one of the UK's most dynamic regional economies — spanning manufacturing heritage in Attercliffe and the Upper Don Valley, emerging digital industries around the Digital Campus, and thriving commercial hubs in Kelham Island, Meadowhall, and Castlegate. At Linkedo, we track Sheffield's local search trends, competitor landscapes, and industry-specific online behaviour to ensure every campaign we run is informed by real Sheffield market data — not generic national templates."
+          description="Sheffield is one of the UK's most dynamic regional economies — spanning manufacturing heritage in Attercliffe and the Upper Don Valley, emerging digital industries around the Digital Campus, and thriving commercial hubs in Kelham Island, Meadowhall, and Castlegate. Before we plan a campaign, we look at the search terms, competitors and customer behaviour in your part of Sheffield, rather than using a generic national template."
           gradient
         >
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
@@ -568,7 +563,7 @@ export default function SheffieldPage() {
         <Section
           eyebrow="Our Process"
           title="How We Work With Sheffield Businesses"
-          description="We follow a clear, structured process with every Sheffield client — from the first discovery call through to ongoing optimisation. You'll always know what we're doing, why we're doing it, and what results it's delivering for your business."
+          description="We follow a clear process with every Sheffield client, from the first discovery call through to ongoing review. You'll know what we're working on, why it matters and what the next steps are."
         >
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {processSteps.map((step, index) => (
@@ -589,7 +584,7 @@ export default function SheffieldPage() {
         {/* FAQs */}
         <Section eyebrow="FAQs" title="Frequently Asked Questions About Our Sheffield Services">
           <div className="max-w-3xl mx-auto">
-            <FAQAccordion items={faqs} />
+            <FAQAccordion items={faqs} forceMount />
           </div>
         </Section>
 
@@ -605,9 +600,7 @@ export default function SheffieldPage() {
               </h2>
               <div className="space-y-4 text-muted-foreground max-w-2xl mx-auto">
                 <p>
-                  Sheffield&apos;s digital marketplace is more competitive than ever — and the businesses investing in
-                  SEO, paid ads, and professional web presence today are the ones winning tomorrow. Don&apos;t let
-                  competitors take the customers that should be yours.
+                  If you want more Sheffield and South Yorkshire customers to find you on Google, in AI answers and on social, book a free strategy call and we&apos;ll review where you stand today.
                 </p>
               </div>
             </div>
