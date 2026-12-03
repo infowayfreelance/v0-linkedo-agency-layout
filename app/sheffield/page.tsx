@@ -632,7 +632,7 @@ export default function SheffieldPage() {
         {/* FAQs */}
         <Section eyebrow="FAQs" title="Frequently Asked Questions About Our Sheffield Services">
           <div className="max-w-3xl mx-auto">
-            <FAQAccordion items={faqs} forceMount />
+            <FAQAccordion items={faqs} forceMount className="[&_[data-slot=accordion-content][data-state=closed]]:hidden" />
           </div>
         </Section>
 
