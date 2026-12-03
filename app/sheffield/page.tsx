@@ -108,55 +108,82 @@ const sheffieldBreadcrumbSchema = {
 const faqs = [
   {
     question: "How much do your digital marketing services cost in Sheffield?",
-    answer:
-      "Our pricing is tailored to your business size, goals, and the services required. We offer flexible monthly packages in GBP with no hidden fees — contact us for a free, no-obligation quote specific to your Sheffield business.",
+    answer: <>Our starting prices are on our <Link href="/pricing">pricing page</Link>: SEO is billed monthly, and the other services are quoted from a starting rate for the work described. For Google Ads and Meta Ads, your ad spend is set separately from our management work. Book a free strategy call for a quote for your Sheffield business.</>,
   },
   {
     question: "Which areas of Sheffield do you cover?",
-    answer:
-      "We serve businesses across the whole of Sheffield and South Yorkshire, including City Centre, Kelham Island, Meadowhall, Attercliffe, Ecclesall, Hillsborough, and all surrounding districts. Remote delivery means location is never a barrier.",
+    answer: "We serve businesses across the whole of Sheffield and South Yorkshire, including City Centre, Kelham Island, Meadowhall, Attercliffe, Ecclesall, Hillsborough, and all surrounding districts. Remote delivery means location is never a barrier.",
   },
   {
     question: "How long does SEO take to show results in Sheffield?",
-    answer:
-      "Most Sheffield businesses begin to see measurable improvements in rankings and organic traffic within three to six months. Timelines vary depending on your industry competitiveness and the current state of your website.",
+    answer: "SEO usually takes months rather than weeks. How long depends on how competitive your sector is in Sheffield and the current state of your website, so we agree what to track at the start and show what has changed in a monthly report.",
   },
   {
     question: "Do you work with small businesses in Sheffield?",
-    answer:
-      "Yes — we work with businesses of all sizes, from sole traders and startups in Kelham Island to established SMEs across South Yorkshire. Our packages are designed to be accessible and scalable as your business grows.",
+    answer: "Yes — we work with businesses of all sizes, from sole traders and startups in Kelham Island to established SMEs across South Yorkshire. Our packages are designed to be accessible and scalable as your business grows.",
   },
   {
     question: "Do I need to be based in Sheffield to work with you?",
-    answer:
-      "No — while we specialise in Sheffield and South Yorkshire, we work with UK businesses remotely. All communication, reporting, and support is handled efficiently online during UK business hours.",
+    answer: "No — while we specialise in Sheffield and South Yorkshire, we work with UK businesses remotely. All communication, reporting and support is handled online, and Linkedo is open 24/7.",
   },
   {
     question: "Can I run SEO and Google Ads at the same time?",
-    answer:
-      "Absolutely — combining SEO and Google Ads is one of the most effective digital strategies for Sheffield businesses. Ads deliver immediate visibility while SEO builds long-term organic growth, and the two channels reinforce each other.",
+    answer: "Yes. Ads can put you in front of Sheffield searchers while SEO builds organic visibility over time, and the search terms that convert in Google Ads help decide which pages to improve for SEO.",
   },
   {
     question: "Are you GDPR compliant?",
-    answer:
-      "Yes — Linkedo is fully compliant with UK GDPR regulations. All data collected through your campaigns and website is handled securely and in accordance with current UK data protection law, giving your Sheffield business complete peace of mind.",
+    answer: "Yes — Linkedo works in line with UK GDPR. Data collected through your campaigns and website is handled securely and in accordance with current UK data protection law.",
   },
   {
     question: "How do I get started with Linkedo in Sheffield?",
-    answer:
-      "Simply book a free strategy call or send us an email at info@linkedo.co.uk. We'll learn about your business, review your current digital presence, and recommend the best approach — with no commitment required.",
+    answer: <>Simply book a free strategy call or send us an email at <a href="mailto:info@linkedo.co.uk">info@linkedo.co.uk</a>. We'll learn about your business, review your current digital presence, and recommend the best approach — with no commitment required.</>,
   },
-]
-
+  {
+    question: "Do you work with businesses across South Yorkshire, not only Sheffield?",
+    answer: "Yes. We work remotely, so a business anywhere in South Yorkshire can work with us in the same way as a Sheffield one: by phone, email and video call, with the same monthly reporting.",
+  },
+  {
+    question: "Do you offer content marketing for Sheffield businesses?",
+    answer: <>Yes. Content marketing is one of our <Link href="/services">services</Link>. We plan articles and page content around what your Sheffield customers search for, so the content supports your <Link href="/seo">SEO</Link> rather than sitting on its own.</>,
+  },
+  {
+    question: "Can you run social media advertising for a Sheffield business?",
+    answer: <>Yes. We plan and manage <Link href="/meta-ads">Meta Ads</Link> on Facebook and Instagram. Your ad spend is set separately from our management work, and we agree with you what a good result looks like before launch.</>,
+  },
+  {
+    question: "Who owns the Google Ads account if I work with Linkedo?",
+    answer: <>You do. You own the <Link href="/google-ads">Google Ads</Link> account and its data. If you already have an account, we can take it over and keep its history rather than starting again.</>,
+  },
+  {
+    question: "When can I contact Linkedo?",
+    answer: <>Any time. Linkedo is open 24/7, so you can call <a href="tel:+447927969991">+44 7927 969991</a>, email <a href="mailto:info@linkedo.co.uk">info@linkedo.co.uk</a> or book a call whenever it suits your working day.</>,
+  },
+];
+const faqSchemaAnswers = [
+  "Our starting prices are on our pricing page: SEO is billed monthly, and the other services are quoted from a starting rate for the work described. For Google Ads and Meta Ads, your ad spend is set separately from our management work. Book a free strategy call for a quote for your Sheffield business.",
+  "We serve businesses across the whole of Sheffield and South Yorkshire, including City Centre, Kelham Island, Meadowhall, Attercliffe, Ecclesall, Hillsborough, and all surrounding districts. Remote delivery means location is never a barrier.",
+  "SEO usually takes months rather than weeks. How long depends on how competitive your sector is in Sheffield and the current state of your website, so we agree what to track at the start and show what has changed in a monthly report.",
+  "Yes — we work with businesses of all sizes, from sole traders and startups in Kelham Island to established SMEs across South Yorkshire. Our packages are designed to be accessible and scalable as your business grows.",
+  "No — while we specialise in Sheffield and South Yorkshire, we work with UK businesses remotely. All communication, reporting and support is handled online, and Linkedo is open 24/7.",
+  "Yes. Ads can put you in front of Sheffield searchers while SEO builds organic visibility over time, and the search terms that convert in Google Ads help decide which pages to improve for SEO.",
+  "Yes — Linkedo works in line with UK GDPR. Data collected through your campaigns and website is handled securely and in accordance with current UK data protection law.",
+  "Simply book a free strategy call or send us an email at info@linkedo.co.uk. We'll learn about your business, review your current digital presence, and recommend the best approach — with no commitment required.",
+  "Yes. We work remotely, so a business anywhere in South Yorkshire can work with us in the same way as a Sheffield one: by phone, email and video call, with the same monthly reporting.",
+  "Yes. Content marketing is one of our services. We plan articles and page content around what your Sheffield customers search for, so the content supports your SEO rather than sitting on its own.",
+  "Yes. We plan and manage Meta Ads on Facebook and Instagram. Your ad spend is set separately from our management work, and we agree with you what a good result looks like before launch.",
+  "You do. You own the Google Ads account and its data. If you already have an account, we can take it over and keep its history rather than starting again.",
+  "Any time. Linkedo is open 24/7, so you can call +44 7927 969991, email info@linkedo.co.uk or book a call whenever it suits your working day.",
+];
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  mainEntity: faqs.map((f) => ({
+  "@id": "https://linkedo.co.uk/sheffield#faq",
+  mainEntity: faqs.map((f, index) => ({
     "@type": "Question",
     name: f.question,
-    acceptedAnswer: { "@type": "Answer", text: f.answer },
+    acceptedAnswer: { "@type": "Answer", text: faqSchemaAnswers[index] },
   })),
-}
+};
 
 const trustBadges = [
   "London-Based Agency",
