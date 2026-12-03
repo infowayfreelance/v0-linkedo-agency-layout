@@ -423,6 +423,41 @@ export default function SheffieldPage() {
           </div>
         </Section>
 
+        {/* Web, SEO and ads across Sheffield and South Yorkshire */}
+        <Section
+          eyebrow="Connected Services"
+          title="Web, SEO and Ads Across Sheffield and South Yorkshire"
+          description="Most businesses that come to us need more than one channel, and they work better when one team plans them together:"
+          gradient
+        >
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="p-6 rounded-xl bg-card/50 border border-border/50">
+              <h3 className="font-semibold text-foreground mb-2">Your website</h3>
+              <p className="text-sm text-muted-foreground">Your website is where every channel sends people. We build and fix sites so they load quickly and make it easy to call or enquire (<Link href="/web-development" className="text-primary hover:underline">web development</Link>).</p>
+            </div>
+            <div className="p-6 rounded-xl bg-card/50 border border-border/50">
+              <h3 className="font-semibold text-foreground mb-2">SEO</h3>
+              <p className="text-sm text-muted-foreground">SEO helps Sheffield and South Yorkshire customers find you when they search for what you do — technical fixes, on-page work, local SEO and content (<Link href="/seo" className="text-primary hover:underline">SEO services</Link>).</p>
+            </div>
+            <div className="p-6 rounded-xl bg-card/50 border border-border/50">
+              <h3 className="font-semibold text-foreground mb-2">Google Ads (PPC)</h3>
+              <p className="text-sm text-muted-foreground">Google Ads puts you in front of people searching now, with conversion tracking set up in an account you own (<Link href="/google-ads" className="text-primary hover:underline">Google Ads</Link>).</p>
+            </div>
+            <div className="p-6 rounded-xl bg-card/50 border border-border/50">
+              <h3 className="font-semibold text-foreground mb-2">Meta Ads</h3>
+              <p className="text-sm text-muted-foreground">Meta Ads can reach people on Facebook and Instagram before they search (<Link href="/meta-ads" className="text-primary hover:underline">Meta Ads</Link>).</p>
+            </div>
+          </div>
+          <p className="text-muted-foreground text-center mt-8">You can start with one channel and add others later; we'll tell you on the strategy call which one we would start with for your business, and why.</p>
+        </Section>
+
+        {/* Content marketing and social */}
+        <Section eyebrow="Content and Social" title="Content Marketing and Social for Sheffield Businesses">
+          <div className="max-w-4xl mx-auto text-center text-muted-foreground">
+            <p>Content marketing is one of our <Link href="/services" className="text-primary hover:underline">services</Link>. For a Sheffield business that usually means service pages that answer real questions, guides your customers search for, and posts that give your Facebook and Instagram ads something worth clicking. We plan content around the searches that already bring people to your sector, link it to the pages that win enquiries, and report on what it brings in. If you also want paid social, we run it through <Link href="/meta-ads" className="text-primary hover:underline">Meta Ads</Link>, with your ad spend set separately from our management work.</p>
+          </div>
+        </Section>
+
         {/* Why Linkedo */}
         <Section eyebrow="Why Choose Us" title="What Working With Linkedo Looks Like">
           <p className="text-muted-foreground max-w-3xl mb-12 mx-auto text-center">
@@ -580,6 +615,19 @@ export default function SheffieldPage() {
 
         {/* Testimonials */}
         
+
+        {/* Strategy call preparation */}
+        <Section eyebrow="Before We Talk" title="What to Have Ready for Your Strategy Call">
+          <div className="max-w-4xl mx-auto">
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <li className="p-5 rounded-xl bg-card/50 border border-border/50 text-muted-foreground"><strong className="text-foreground">Your website address</strong> and the services or products that matter most to your business.</li>
+              <li className="p-5 rounded-xl bg-card/50 border border-border/50 text-muted-foreground"><strong className="text-foreground">Where your customers are:</strong> Sheffield only, South Yorkshire, or further afield.</li>
+              <li className="p-5 rounded-xl bg-card/50 border border-border/50 text-muted-foreground"><strong className="text-foreground">Access you already have:</strong> Google Analytics, Search Console, Google Ads or Meta Business Manager, if you use them. If you don't, that's fine — we can set them up in accounts you own.</li>
+              <li className="p-5 rounded-xl bg-card/50 border border-border/50 text-muted-foreground"><strong className="text-foreground">What a good enquiry looks like</strong> for you, so we track the right thing from day one.</li>
+            </ul>
+            <p className="text-sm text-muted-foreground mt-6 text-center">Useful reading before the call: <Link href="/blog/meta-ads-vs-google-ads" className="text-primary hover:underline">Meta Ads vs Google Ads</Link>, <Link href="/blog/seo-for-small-businesses" className="text-primary hover:underline">SEO for small businesses</Link>, <Link href="/blog/why-not-ranking-on-google-2026" className="text-primary hover:underline">why your site isn't ranking on Google</Link> and <Link href="/blog/what-is-ai-seo" className="text-primary hover:underline">what AI SEO is</Link>.</p>
+          </div>
+        </Section>
 
         {/* FAQs */}
         <Section eyebrow="FAQs" title="Frequently Asked Questions About Our Sheffield Services">
