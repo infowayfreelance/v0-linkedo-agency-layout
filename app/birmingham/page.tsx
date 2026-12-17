@@ -420,7 +420,7 @@ export default function BirminghamPage() {
                 Birmingham &amp; West Midlands <span className="text-gradient-primary">Digital Marketing Agency</span>
               </h1>
               <p className="text-lg text-muted-foreground mb-4 max-w-3xl">
-                Linkedo is a digital marketing agency helping Birmingham and West Midlands businesses win more enquiries through SEO, Google Ads, Meta Ads and web development.
+                Looking for a Birmingham digital marketing company? Linkedo is a digital marketing agency helping Birmingham and West Midlands businesses win more enquiries through SEO, Google Ads, Meta Ads and web development.
               </p>
               <p className="text-base text-muted-foreground mb-8 max-w-3xl">
                 We work with businesses across the West Midlands — from the Colmore Business District and Brindleyplace
@@ -825,6 +825,9 @@ export default function BirminghamPage() {
                 { label: "SEO Services", href: "/seo" },
                 { label: "Google Ads / PPC", href: "/google-ads" },
                 { label: "Web Development", href: "/web-development" },
+                { label: "Meta Ads", href: "/meta-ads" },
+                { label: "Branding & Identity", href: "/branding" },
+                { label: "All Locations", href: "/locations" },
               ]}
             />
           </div>
