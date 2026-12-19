@@ -102,19 +102,19 @@ const seoServices = [
   {
     iconName: "Settings",
     title: "Technical SEO",
-    description: "Site speed optimisation, crawlability fixes, schema markup and Core Web Vitals improvements.",
+    description: "For pages held back by crawl or speed issues, our technical SEO services assess crawlability, site speed, Core Web Vitals and structured data, then prioritise fixes.",
     href: "#",
   },
   {
     iconName: "FileText",
     title: "On-Page SEO",
-    description: "Content optimisation, keyword mapping, internal linking and meta tag optimisation.",
+    description: "Our on-page SEO services map search terms to the right pages and improve titles, meta descriptions, headings, copy and internal links so each page has a clearer purpose.",
     href: "#",
   },
   {
     iconName: "MapPin",
     title: "Local SEO",
-    description: "Google Business Profile optimisation, local citations and location-based content strategy.",
+    description: "Our local SEO services review Google Business Profile details, local citations and location pages, then prioritise accurate information for the areas your business serves.",
     href: "#",
   },
   {
