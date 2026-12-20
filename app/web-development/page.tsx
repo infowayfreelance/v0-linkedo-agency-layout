@@ -296,7 +296,7 @@ export default function WebDevelopmentPage() {
               Web Development
             </span>
             <h1 className="text-4xl lg:text-5xl font-bold text-foreground mb-6">
-              Custom Websites <span className="text-gradient-primary">That Drive Results</span>
+              Web Development <span className="text-gradient-primary">Services for UK Businesses</span>
             </h1>
             <p className="text-lg text-muted-foreground mb-8">
               We design and build custom websites and web apps for UK businesses, from discovery and design to development, testing and launch, with support after go-live.
