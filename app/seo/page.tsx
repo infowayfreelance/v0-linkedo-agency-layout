@@ -391,10 +391,10 @@ export default function SEOServicePage() {
             </h2>
             <p className="text-muted-foreground mb-6">
               We don't just create content—we optimise it to rank higher, engage readers and help visitors take the next step.
+            </p>
             <p className="text-muted-foreground mt-4">
               Try our free <Link href="/meta-title-generator" className="text-primary underline underline-offset-4">meta title generator</Link> and{" "}
               <Link href="/meta-description-generator" className="text-primary underline underline-offset-4">meta description generator</Link>.
-            </p>
             </p>
             <ul className="space-y-3">
               {[
