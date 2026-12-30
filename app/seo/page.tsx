@@ -103,37 +103,31 @@ const seoServices = [
     iconName: "Settings",
     title: "Technical SEO",
     description: "For pages held back by crawl or speed issues, our technical SEO services assess crawlability, site speed, Core Web Vitals and structured data, then prioritise fixes.",
-    href: "#",
   },
   {
     iconName: "FileText",
     title: "On-Page SEO",
     description: "Our on-page SEO services map search terms to the right pages and improve titles, meta descriptions, headings, copy and internal links so each page has a clearer purpose.",
-    href: "#",
   },
   {
     iconName: "MapPin",
     title: "Local SEO",
     description: "Our local SEO services review Google Business Profile details, local citations and location pages, then prioritise accurate information for the areas your business serves.",
-    href: "#",
   },
   {
     iconName: "Link",
     title: "Link Building",
     description: "Digital PR, outreach and useful content that relevant sites want to link to. No paid or swapped links.",
-    href: "#",
   },
   {
     iconName: "Search",
     title: "Keyword Research",
     description: "In-depth analysis to find high-value, low-competition keywords for your niche.",
-    href: "#",
   },
   {
     iconName: "BarChart3",
     title: "SEO Analytics",
     description: "Custom dashboards, ranking tracking, and monthly performance reports.",
-    href: "#",
   },
 ]
 
