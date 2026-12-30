@@ -8,13 +8,7 @@ import { Footer } from "@/components/layout/footer"
 import { FloatingQuoteButton } from "@/components/ui/floating-quote-button"
 import { CookieBanner } from "@/components/cookie-consent/cookie-banner"
 
-export function ConditionalLayout({
-  children,
-  copyrightYear,
-}: {
-  children: React.ReactNode
-  copyrightYear: number
-}) {
+export function ConditionalLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname()
 
   const isTeamPage = pathname?.startsWith("/team")
@@ -28,7 +22,7 @@ export function ConditionalLayout({
     <>
       <Header />
       {children}
-      <Footer copyrightYear={copyrightYear} />
+      <Footer />
       <FloatingQuoteButton />
       <CookieBanner />
     </>
