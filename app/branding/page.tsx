@@ -150,24 +150,16 @@ const brandingFaqSchema = {
     },
     {
       "@type": "Question",
-      "name": "Is Linkedo open 24/7?",
+      "name": "How do I contact Linkedo about branding?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, Linkedo is open 24/7. Call +44 7927 969991 or email info@linkedo.co.uk, or use the contact form to start your brand project."
+        "text": "Call +44 7927 969991 or email info@linkedo.co.uk, or use the contact form to start your brand project."
       }
     }
   ]
 }
 
-const brandingBreadcrumbSchema = {
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  itemListElement: [
-    { "@type": "ListItem", position: 1, name: "Home", item: "https://linkedo.co.uk" },
-    { "@type": "ListItem", position: 2, name: "Services", item: "https://linkedo.co.uk/services" },
-    { "@type": "ListItem", position: 3, name: "Branding", item: "https://linkedo.co.uk/branding" },
-  ],
-}
+const brandingBreadcrumbSchema = [redacted-unscanned]
 
 const faqs = [
   { question: "What does a Linkedo branding project include?", answer: <>Depending on what you need, a project can cover brand strategy (positioning, messaging and your unique value proposition), brand identity (logo design and variations, colour palette, typography and brand voice), brand guidelines, and applications such as business cards and stationery, social media templates, email signatures and presentation decks. We agree the scope with you before work starts.</> },
@@ -180,7 +172,7 @@ const faqs = [
   { question: "How do you make sure my brand colours are accessible on a website?", answer: <>We check text and background pairings against the WCAG contrast guidance, which asks for a contrast ratio of at least 4.5:1 for normal-size text at level AA (<a href="https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html" target="_blank" rel="noopener">W3C</a>). This matters most when the same palette is used on your website and in your adverts.</> },
   { question: "Can you build the website and marketing for the new brand too?", answer: <>Yes. Linkedo also provides <Link href="/web-development">web development</Link>, <Link href="/seo">SEO</Link>, <Link href="/google-ads">Google Ads</Link> and <Link href="/meta-ads">Meta Ads</Link>, so your new brand can be applied across your website and campaigns. See our <Link href="/portfolio">portfolio</Link> and <Link href="/case-studies">case studies</Link> for examples of our work.</> },
   { question: "How much does branding cost?", answer: <>It depends on the scope: a brand refresh, a full identity, strategy work and guidelines are different projects. See our <Link href="/pricing">pricing page</Link> for how we price our services, or <Link href="/contact">contact us</Link> with a short description of what you need.</> },
-  { question: "Is Linkedo open 24/7?", answer: <>Yes, Linkedo is open 24/7. Call +44 7927 969991 or email info@linkedo.co.uk, or use the <Link href="/contact">contact form</Link> to start your brand project.</> },
+  { question: "How do I contact Linkedo about branding?", answer: <>Call +44 7927 969991 or email info@linkedo.co.uk, or use the <Link href="/contact">contact form</Link> to start your brand project.</> },
 ]
 
 const services = [
@@ -228,7 +220,7 @@ export default function BrandingPage() {
               Build a Brand <span className="text-gradient-primary">That Stands Out</span>
             </h1>
             <p className="text-lg text-muted-foreground mb-8">
-              Strategic branding that creates memorable impressions and builds lasting connections with your audience. Linkedo helps UK businesses with brand strategy, identity design, brand guidelines and brand refreshes, and is open 24/7.
+              Strategic branding that creates memorable impressions and builds lasting connections with your audience. Linkedo helps UK businesses with brand strategy, identity design, brand guidelines and brand refreshes.
             </p>
           </div>
 
@@ -422,7 +414,7 @@ export default function BrandingPage() {
             Let's create a brand identity that captures your essence and resonates with your audience.
           </p>
           <p className="text-muted-foreground mb-6 leading-relaxed">
-            Linkedo is open 24/7. Call +44 7927 969991, email info@linkedo.co.uk or <Link href="/contact" className="text-primary hover:underline">contact us</Link>.
+            Call +44 7927 969991, email info@linkedo.co.uk or <Link href="/contact" className="text-primary hover:underline">contact us</Link>.
           </p>
           <AnimatedButton href="/contact" variant="primary" size="lg">
             Start Your Brand Project
