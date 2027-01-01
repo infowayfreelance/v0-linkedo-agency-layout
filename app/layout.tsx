@@ -19,13 +19,6 @@ const organizationSchema = {
     url: "https://linkedo.co.uk/favicon.png",
   },
   telephone: "+44 7927 969991",
-  openingHours: "Mo-Su 00:00-23:59",
-  openingHoursSpecification: [{
-    "@type": "OpeningHoursSpecification",
-    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-    opens: "00:00",
-    closes: "23:59",
-  }],
   email: "info@linkedo.co.uk",
   description:
     "Linkedo is a digital marketing agency serving B2B and B2C businesses across the UK with web development, SEO, and paid advertising.",
