@@ -159,7 +159,15 @@ const brandingFaqSchema = {
   ]
 }
 
-const brandingBreadcrumbSchema = [redacted-unscanned]
+const brandingBreadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://linkedo.co.uk" },
+    { "@type": "ListItem", position: 2, name: "Services", item: "https://linkedo.co.uk/services" },
+    { "@type": "ListItem", position: 3, name: "Branding", item: "https://linkedo.co.uk/branding" },
+  ],
+}
 
 const faqs = [
   { question: "What does a Linkedo branding project include?", answer: <>Depending on what you need, a project can cover brand strategy (positioning, messaging and your unique value proposition), brand identity (logo design and variations, colour palette, typography and brand voice), brand guidelines, and applications such as business cards and stationery, social media templates, email signatures and presentation decks. We agree the scope with you before work starts.</> },
