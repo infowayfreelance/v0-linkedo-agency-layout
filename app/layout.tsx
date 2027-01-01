@@ -141,6 +141,8 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode
 }>) {
+  const copyrightYear = new Date().getUTCFullYear()
+
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
       <head>
@@ -164,7 +166,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             title="Google Tag Manager"
           />
         </noscript>
-        <ConditionalLayout>{children}</ConditionalLayout>
+        <ConditionalLayout copyrightYear={copyrightYear}>{children}</ConditionalLayout>
         <Analytics />
       </body>
     </html>
