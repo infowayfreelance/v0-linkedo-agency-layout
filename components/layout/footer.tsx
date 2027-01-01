@@ -30,7 +30,7 @@ const locations = [
   { city: "483 Green Lanes, London N13 4BS, United Kingdom" },
 ]
 
-export function Footer() {
+export function Footer({ copyrightYear }: { copyrightYear: number }) {
   return (
     <footer className="border-t border-border bg-card/30">
       <MainShell className="py-10 sm:py-12 lg:py-16">
@@ -126,7 +126,7 @@ export function Footer() {
         {/* Bottom Bar */}
         <div className="mt-10 sm:mt-12 pt-6 sm:pt-8 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-muted-foreground">
-            ©{new Date().getFullYear()} Linkedo. All rights reserved.
+            ©{copyrightYear} Linkedo. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
             <Link href="/privacy" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
